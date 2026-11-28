@@ -1,0 +1,12 @@
+- 05:05 [루틴] 발행함 수집 자료 받음 (Cowork 2026-11-29T03:12:00+09:00): 채널 3개·항목 5건, 원문 발췌 13개
+- 05:05 [루틴] setup: python playwright 1.63.0 으로 맞춰 사전 설치 Chromium 사용(키트 수정 없음). raw_parts A~F(채널 61개)를 runs/raw 에 배치
+- 05:15 [루틴] 2단계 collect.py: 후보 nonferrous 18·steel 44·resin 5·chemical 5, 2곳 이상 묶음 3개(KIET 전망·포스코 임금교섭·S-Oil 샤힌). 다음 호수 No.62 (일요일 호, 게재일 11-22~11-29 KST)
+- 05:40 [루틴] 3단계 선정
+  - 스틸: 철강금속신문 '日, 韓 도금강판에 최대 38% 반덤핑관세 확정' — 단독 보도 — 관세·무역구제 결정(일본 각의 11/27 확정, 12/3부터 5년)
+  - 레진: European Commission 'Commission initiates safeguard investigation into imports of certain composites'(11/23) — 단독(기관 발표) — 무역구제 조사 개시(복합소재 수지·EPI·IPDA·무수말레산, 모든 수입국)
+  - 화공: Investing.com 'Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks'(11/28) — 단독 보도 — 공급 차질(호르무즈 유조선 2척 기뢰 화재, 상선 158척 항로 변경)
+  - 비철: 비움 — Ero Copper Tucumã(Yahoo 전재 원 발행처 Mining Technology, 비허용) / Norsk Hydro Qatalum·LME Tsingshan(MINING.COM 읽기 불가, 허용 전재본 못 찾음) / 철강금속신문 동·아연·니켈 시황(가격 시황)
+  - 뺀 후보: KIET 2027 철강 전망(전망·의견) / 포스코 임금교섭(노사) / S-Oil 샤힌(11-26 호 게시) / 산업부 PVC·석도강판(11-27 호 같은 URL) / 이데일리 K철강 감산·이라크 OPEC(11-28 호 같은 URL) / Tata-APL Apollo(11-24 호 같은 사건, 새 사실 부족) / worldsteel 10월 조강·USTR 301(스틸 1건 한도, 일본 확정관세가 국내 직접 영향 커 우선) / ICIS 브라질 PE 반덤핑 검토·英 PET 세이프가드(검토 지시·제안 단계, 결정 아님 — 레진 1건 한도) / Saudi 싱가포르 원유 저장(10/26 게재, 범위 밖) / 연방관보 HFC 블렌드(robots 차단)
+- 05:42 [루틴] 4단계: Cowork 발췌 사용. EU 집행위 발표는 루틴 WebFetch 로 원문 문장 5개 추가 발췌해 같은 파일에 덧붙임
+- 05:50 [루틴] 6단계: render --check 오류 0(경고: 단독 보도 3건 — 위 기준 기록), 렌더 5장(라이트), dedup 중복 없음. JPG 5장 확인 — 잘림·겹침 없음. 환경: pillow 재설치(작업 환경만)
+- 보고: 받은 곳 = Cowork 수집 자료(발행함 feeds/2026-11-29, raw_parts 포함) / 뉴스 3건(철강금속신문, European Commission, Investing.com) / 전날(11-28) 게시 확인됨 / 7단계 gh_handoff 로 claude/intelligent-planck-cdne62 push
