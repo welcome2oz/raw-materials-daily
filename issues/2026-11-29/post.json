@@ -1,0 +1,185 @@
+{
+  "id": "2026-11-29-brief",
+  "date": "2026-11-29",
+  "issue": 62,
+  "category": "brief",
+  "topic": "tariff",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "日, 韓 도금강판\n**반덤핑관세 확정**",
+      "sub": "11월 23일~28일(현지) 국내외 보도·기관 발표 기준\n오늘의 원재료 뉴스 3건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "steel",
+      "topic": "tariff",
+      "src": "snm-japan-hdg-ad",
+      "headline": "日, 韓 도금강판\n**반덤핑관세 확정**",
+      "toc": "일본, 한국산 용융아연도금강판 29.2~38.0% 확정 반덤핑관세 5년 부과",
+      "orig": "日, 韓 도금강판에 최대 38% 반덤핑관세 확정…5년간 수출 빗장",
+      "why": "대일 도금강판 수출 물량의 국내 유입 가능성 점검",
+      "key": {
+        "value": "최대 38.0%",
+        "label": "한국산 확정 반덤핑관세율"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "한국산 용융아연도금강판 · 업체별 확정 세율",
+          "items": [
+            {"k": "POSCO", "v": "29.2%", "sub": "가장 낮은 세율", "tone": "warn"},
+            {"k": "동국씨엠·세아씨엠", "v": "각각 30.6%", "tone": "warn"},
+            {"k": "기타", "v": "38.0%", "sub": "KG스틸·현대제철 등", "tone": "alert"}
+          ]
+        },
+        {
+          "type": "stats",
+          "half": true,
+          "items": [
+            {"value": "5", "unit": "년", "label": "12월 3일~2031년 12월 2일", "hi": true}
+          ]
+        },
+        {
+          "type": "stats",
+          "half": true,
+          "items": [
+            {"value": "50.1~55.3", "unit": "%", "label": "중국산 확정 세율"}
+          ]
+        }
+      ],
+      "facts": [
+        {"t": "지난 8월부터 적용된 잠정 세율이 그대로 확정"}
+      ],
+      "coverage": [
+        {
+          "publisher": "철강금속신문",
+          "title": "日, 韓 도금강판에 최대 38% 반덤핑관세 확정…5년간 수출 빗장",
+          "url": "http://www.snmnews.com/news/articleView.html?idxno=578049",
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "resin",
+      "topic": "tariff",
+      "src": "ec-composites-safeguard",
+      "headline": "EU, 복합소재·수지\n**세이프가드 조사 개시**",
+      "toc": "EU 집행위, 유리섬유 강화재·에폭시 등 복합소재 원료 수입 세이프가드 조사 개시",
+      "orig": "Commission initiates safeguard investigation into imports of certain composites",
+      "why": "에폭시·무수말레산 등 EU향 수출·조달 영향 점검",
+      "key": {
+        "value": "모든 수입국",
+        "label": "세이프가드 조사 대상 원산지"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "EU 세이프가드 조사 · 대상 품목",
+          "items": [
+            {"k": "FIBRE", "v": "유리섬유 강화재", "sub": "촙드 스트랜드·로빙·매트", "tone": "warn"},
+            {"k": "RESIN", "v": "복합소재 제조용 수지", "tone": "warn"},
+            {"k": "CHEM", "v": "에피클로로히드린·IPDA·무수말레산", "tone": "warn"}
+          ]
+        }
+      ],
+      "facts": [
+        {"t": "개시 네다섯 달 뒤 잠정 조치 가능, 회원국 가중다수결 필요"}
+      ],
+      "coverage": [
+        {
+          "publisher": "European Commission",
+          "title": "Commission initiates safeguard investigation into imports of certain composites",
+          "url": "https://policy.trade.ec.europa.eu/news/commission-initiates-safeguard-investigation-imports-certain-composites-2026-11-23_en",
+          "date": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "chemical",
+      "topic": "supply",
+      "src": "inv-iran-maritime-opec",
+      "headline": "호르무즈 유조선\n**기뢰 화재 2척**",
+      "toc": "호르무즈 해협 유조선 2척 기뢰 접촉 후 화재, OPEC+ 회의 앞두고 걸프 수출 불확실성",
+      "orig": "Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks",
+      "why": "중동산 원유·나프타 선적 지연 가능성 점검",
+      "key": {
+        "value": "158척",
+        "label": "4월 봉쇄 이후 미군이 항로 변경시킨 상선"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "호르무즈 해협 · 해상 위험",
+          "items": [
+            {"k": "IRGC", "v": "유조선 2척 기뢰 접촉 후 화재", "tone": "alert"},
+            {"k": "US", "v": "상선 158척 항로 변경, 6척 무력화", "tone": "alert"},
+            {"k": "OPEC+", "v": "일요일 회의, 걸프 수출 불확실성", "tone": "warn"}
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Investing.com",
+          "title": "Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks",
+          "url": "https://investing.com/news/economy-news/iran-war-intensifies-maritime-risks-as-opec-prepares-for-oil-supply-talks-5054196",
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    {"type": "closing"}
+  ],
+  "sources": [
+    {
+      "id": "snm-japan-hdg-ad",
+      "publisher": "철강금속신문",
+      "title": "日, 韓 도금강판에 최대 38% 반덤핑관세 확정…5년간 수출 빗장",
+      "date": "2026-11-28",
+      "time": "17:14",
+      "accessed": "2026-11-29",
+      "url": "http://www.snmnews.com/news/articleView.html?idxno=578049",
+      "evidence": [
+        "한국산에는 29.2~38.0%, 중국산에는 50.1~55.3%에 달하는 반덤핑관세가 향후 5년간 적용된다.",
+        "해당 정령은 오는 12월 2일 공포되며 12월 3일부터 2031년 12월 2일까지 5년간 확정관세가 부과된다.",
+        "업체별 확정 반덤핑관세율은 포스코가 29.2%로 가장 낮았으며 동국씨엠과 세아씨엠에는 각각 30.6%가 적용된다.",
+        "KG스틸과 현대제철 등 기타 공급업체에는 한국산 최고세율인 38.0%가 적용된다.",
+        "한국과 중국 철강사 모두 지난 8월부터 적용받았던 잠정 반덤핑관세율이 그대로 확정됐다."
+      ]
+    },
+    {
+      "id": "ec-composites-safeguard",
+      "publisher": "European Commission",
+      "title": "Commission initiates safeguard investigation into imports of certain composites",
+      "date": "2026-11-23",
+      "accessed": "2026-11-29",
+      "url": "https://policy.trade.ec.europa.eu/news/commission-initiates-safeguard-investigation-imports-certain-composites-2026-11-23_en",
+      "evidence": [
+        "It includes glass fibre reinforcements (such as chopped strands, rovings and mats), composite manufacturing resins",
+        "such as epichlorohydrin (EPI), isophorone diamine (IPDA) and maleic anhydride (MAN)",
+        "whereas the safeguard investigation covers a broader range of composite input materials imported from all countries",
+        "Provisional measures may be imposed four or five months after initiation",
+        "The imposition of safeguard measures would need to be supported by a qualified majority of EU Member States."
+      ]
+    },
+    {
+      "id": "inv-iran-maritime-opec",
+      "publisher": "Investing.com",
+      "title": "Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks",
+      "date": "2026-11-28",
+      "time": "01:52",
+      "accessed": "2026-11-29",
+      "url": "https://investing.com/news/economy-news/iran-war-intensifies-maritime-risks-as-opec-prepares-for-oil-supply-talks-5054196",
+      "evidence": [
+        "Iran’s Islamic Revolutionary Guard Corps (IRGC) said two oil tankers caught fire after encountering naval mines",
+        "The U.S. military said it had redirected 158 commercial vessels and disabled six since the blockade began in April.",
+        "OPEC+ producers are expected to meet Sunday amid growing uncertainty surrounding Gulf energy exports."
+      ]
+    }
+  ],
+  "caption": "11월 23일~28일(현지) 국내외 보도·기관 발표 기준 원재료 뉴스 3건.\n\n1) 일본 정부, 한국산 용융아연도금강판에 29.2~38.0% 확정 반덤핑관세 결정. 12월 3일부터 2031년 12월 2일까지 5년간 부과, 포스코 29.2%·동국씨엠·세아씨엠 30.6%·기타 38.0%, 중국산 50.1~55.3% (철강금속신문)\n2) EU 집행위, 유리섬유 강화재·복합소재 제조용 수지·에피클로로히드린·IPDA·무수말레산 등 복합소재 원료 수입에 세이프가드 조사 개시. 모든 수입국 대상, 개시 4~5개월 뒤 잠정 조치 가능 (European Commission)\n3) 호르무즈 해협에서 유조선 2척이 기뢰 접촉 후 화재(IRGC 발표). 미군은 4월 봉쇄 이후 상선 158척 항로 변경·6척 무력화, OPEC+는 일요일 회의 예정 (Investing.com)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": ["원자재", "도금강판", "반덤핑", "세이프가드", "호르무즈"]
+}
