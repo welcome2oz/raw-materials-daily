@@ -1,0 +1,259 @@
+{
+  "id": "2026-11-30-brief",
+  "date": "2026-11-30",
+  "issue": 63,
+  "category": "brief",
+  "topic": "supply",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "OPEC+, 2027 결정\n**6월로 미뤄**",
+      "sub": "11월 24일~29일(현지) 국내외 보도·기관 발표 기준\n오늘의 원재료 뉴스 3건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "steel",
+      "topic": "supply",
+      "src": "ws-crude-oct2026",
+      "headline": "10월 세계 조강\n**중국 1.6% 감소**",
+      "toc": "worldsteel 10월 조강 생산: 중국 70.8Mt(-1.6%), 한국 5.3Mt(+3.7%), 미국 7.5Mt(+8.4%)",
+      "orig": "October 2026 crude steel production",
+      "why": "중국·아시아 생산 변화와 수입재 물량 점검",
+      "key": {
+        "value": "70.8 Mt",
+        "label": "중국 10월 조강 생산"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "half": true,
+          "items": [
+            {
+              "value": "70.8",
+              "unit": "Mt",
+              "label": "중국 · 전년 대비 -1.6%",
+              "hi": true
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "half": true,
+          "items": [
+            {
+              "value": "5.3",
+              "unit": "Mt",
+              "label": "한국 · 전년 대비 +3.7%"
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "10월 조강 생산 · 전년 동월 대비",
+          "items": [
+            {
+              "k": "INDIA",
+              "v": "14.5Mt, +3.6%",
+              "tone": "ok"
+            },
+            {
+              "k": "US",
+              "v": "7.5Mt, +8.4%",
+              "sub": "추정치",
+              "tone": "ok"
+            },
+            {
+              "k": "JAPAN",
+              "v": "6.7Mt, -2.3%",
+              "tone": "warn"
+            },
+            {
+              "k": "EU(27)",
+              "v": "10.5Mt, -4.0%",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "중동 3.9Mt로 27.7% 감소, 베트남 2.7Mt로 28.5% 증가"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "worldsteel",
+          "title": "October 2026 crude steel production",
+          "url": "https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "resin",
+      "topic": "tariff",
+      "src": "icis-brazil-pe-ad-review",
+      "headline": "브라질, 美·加 PE\n**반덤핑 재검토**",
+      "toc": "브라질 Gecex, 미국·캐나다산 PE 반덤핑관세 기술 검토 지시…유지·인상·철회 판단",
+      "orig": "Brazil's Gecex orders technical review of PE antidumping duties on US, Canada",
+      "why": "남미향 PE 수출 경쟁 구도 변화 점검",
+      "key": {
+        "value": "유지·인상·철회",
+        "label": "Camex 기술 검토 결론 선택지"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "브라질 PE 반덤핑관세 · 진행 상황",
+          "items": [
+            {
+              "k": "GECEX",
+              "v": "제243차 회의서 기술 분석 요청",
+              "tone": "warn"
+            },
+            {
+              "k": "CAMEX",
+              "v": "기술 메모로 유지·인상·철회 판단",
+              "tone": "warn"
+            },
+            {
+              "k": "APRIL",
+              "v": "정부, 잠정 수준 유지 결정",
+              "sub": "덤핑률 더 높다는 기술 판단에도",
+              "tone": "alert"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "대상 업체에 ExxonMobil·Dow·Chevron Phillips·LyondellBasell·Westlake 포함"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "ICIS",
+          "title": "Brazil's Gecex orders technical review of PE antidumping duties on US, Canada",
+          "url": "https://www.icis.com/explore/resources/news/2026/11/27/11243848/brazils-gecex-orders-technical-review-of-pe-antidumping-duties-on-us-canada",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "chemical",
+      "topic": "supply",
+      "src": "inv-opec-q1-2027-hold",
+      "headline": "OPEC+, 2027 결정\n**6월로 미뤄**",
+      "toc": "OPEC+, 2027년 생산 쿼터·생산능력 결정 연기…능력 평가 3월 마무리, 6월 또는 그 이전 결정",
+      "orig": "OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war",
+      "why": "2027년 상반기 원유·나프타 수급 시나리오 점검",
+      "key": {
+        "value": "결정 연기",
+        "label": "2027년 생산 쿼터·생산능력"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "OPEC+ 일요일 온라인 회의 결과",
+          "items": [
+            {
+              "k": "DECISION",
+              "v": "2027 쿼터·생산능력 결정 연기",
+              "tone": "warn"
+            },
+            {
+              "k": "MARCH",
+              "v": "첫 회원국 생산능력 평가 마무리",
+              "tone": "warn"
+            },
+            {
+              "k": "JUNE",
+              "v": "6월 또는 그 이전 결정",
+              "sub": "시장 상황·평가 결과에 따라",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "이라크·카자흐스탄, 배정 기준치가 너무 낮다며 이의 제기"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Investing.com",
+          "title": "OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war",
+          "url": "https://investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "type": "closing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ws-crude-oct2026",
+      "publisher": "worldsteel",
+      "title": "October 2026 crude steel production",
+      "date": "2026-11-24",
+      "accessed": "2026-11-30",
+      "url": "https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/",
+      "evidence": [
+        "China produced 70.8 Mt in October 2026, down 1.6% on October 2025.",
+        "South Korea produced 5.3 Mt, up 3.7%.",
+        "India produced 14.5 Mt, up 3.6%.",
+        "The United States is estimated to have produced 7.5 Mt, up 8.4%.",
+        "Japan produced 6.7 Mt, down 2.3%.",
+        "The EU (27) produced 10.5 Mt, down 4.0%.",
+        "The Middle East produced 3.9 Mt, down 27.7%.",
+        "Viet Nam produced 2.7 Mt, up 28.5%."
+      ]
+    },
+    {
+      "id": "icis-brazil-pe-ad-review",
+      "publisher": "ICIS",
+      "title": "Brazil's Gecex orders technical review of PE antidumping duties on US, Canada",
+      "date": "2026-11-27",
+      "accessed": "2026-11-30",
+      "url": "https://www.icis.com/explore/resources/news/2026/11/27/11243848/brazils-gecex-orders-technical-review-of-pe-antidumping-duties-on-us-canada",
+      "evidence": [
+        "Brazil’s foreign trade committee Gecex has asked for a technical analysis",
+        "At its 243rd ordinary meeting, Gecex, the executive management committee of the Chamber of Foreign Trade",
+        "Camex will prepare a technical note indicating whether the ADDs should be maintained, increased or revoked.",
+        "In April, the government chose to maintain duties at provisional levels",
+        "despite technical findings that pointed to significantly higher dumping.",
+        "including ExxonMobil Chemical, Dow, Chevron Phillips Chemical, LyondellBasell, Westlake"
+      ]
+    },
+    {
+      "id": "inv-opec-q1-2027-hold",
+      "publisher": "Investing.com",
+      "title": "OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war",
+      "date": "2026-11-29",
+      "time": "11:06",
+      "accessed": "2026-11-30",
+      "url": "https://investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554",
+      "evidence": [
+        "OPEC+ postponed key decisions on future output quotas and member production capacity at its online meeting on Sunday",
+        "will now conclude its first-ever review of members' production capacity in March",
+        "in June or sooner, depending on market conditions and the review's findings.",
+        "Iraq and Kazakhstan challenged their assigned thresholds as too low"
+      ]
+    }
+  ],
+  "caption": "11월 24일~29일(현지) 국내외 보도·기관 발표 기준 원재료 뉴스 3건.\n\n1) worldsteel 10월 조강 생산: 중국 70.8Mt(전년 대비 -1.6%), 인도 14.5Mt(+3.6%), 미국 7.5Mt(+8.4%, 추정), 일본 6.7Mt(-2.3%), 한국 5.3Mt(+3.7%), EU 10.5Mt(-4.0%) (worldsteel)\n2) 브라질 대외무역위 Gecex, 미국·캐나다산 PE 반덤핑관세 기술 검토 지시. Camex가 유지·인상·철회 여부를 기술 메모로 제시 예정 (ICIS)\n3) OPEC+, 일요일 온라인 회의에서 2027년 생산 쿼터·회원국 생산능력 결정 연기. 첫 생산능력 평가는 3월 마무리, 결정은 6월 또는 그 이전 (Investing.com)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": [
+    "원자재",
+    "조강생산",
+    "폴리에틸렌",
+    "반덤핑",
+    "OPEC"
+  ]
+}
