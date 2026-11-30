@@ -1,0 +1,299 @@
+{
+  "id": "2026-12-01-brief",
+  "date": "2026-12-01",
+  "issue": 63,
+  "category": "brief",
+  "topic": "supply",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "아르셀로미탈 남아공\n**국영 IDC에 매각**",
+      "sub": "11월 30일(현지) 외신 보도 기준\n오늘의 원재료 뉴스 3건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "steel",
+      "topic": "maker",
+      "src": "inv-arcelormittal-sa-idc",
+      "headline": "아르셀로미탈 남아공\n**국영 IDC에 매각**",
+      "toc": "ArcelorMittal, 남아공 법인(AMSA) 지분 과반을 국영 IDC에 매각…IDC 약 78%·AM 22%",
+      "orig": "ArcelorMittal sells majority South Africa stake to IDC",
+      "why": "남아공산 철강 공급사 지배구조 변화 점검",
+      "key": {
+        "value": "약 78%",
+        "label": "거래 후 IDC의 AMSA 지분"
+      },
+      "viz": [
+        {
+          "type": "split",
+          "title": "거래 완료 후 AMSA 지분",
+          "unit": "%",
+          "parts": [
+            {
+              "label": "IDC(국영)",
+              "value": 78
+            },
+            {
+              "label": "ArcelorMittal",
+              "value": 22
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "ArcelorMittal South Africa (AMSA) · 거래 조건",
+          "items": [
+            {
+              "k": "PURPOSE",
+              "v": "AMSA 자본 확충",
+              "sub": "재무구조·장기 운영 지속성 강화",
+              "tone": "warn"
+            },
+            {
+              "k": "3 YEARS",
+              "v": "AM 22% 최소 3년 보유",
+              "sub": "이후 상호 풋·콜옵션으로 IDC 인수 가능",
+              "tone": "warn"
+            },
+            {
+              "k": "LISTING",
+              "v": "요하네스버그 증시 상장 폐지",
+              "tone": "alert"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "완료 시 AMSA는 ArcelorMittal 연결 실적에서 제외"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "The Wall Street Journal",
+          "title": "ArcelorMittal to Sell Majority Stake in South African Unit to State-Owned IDC",
+          "url": "https://www.wsj.com/finance/investing/arcelormittal-to-sell-majority-stake-in-south-african-unit-to-state-owned-idc-1468695c",
+          "date": "2026-11-29"
+        },
+        {
+          "publisher": "Investing.com",
+          "title": "ArcelorMittal sells majority South Africa stake to IDC",
+          "url": "https://www.investing.com/news/stock-market-news/arcelormittal-sells-majority-south-africa-stake-to-idc-93CH-5055142",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "resin",
+      "topic": "maker",
+      "src": "icis-bpcl-andhra-complex",
+      "headline": "인도 BPCL\n**에틸렌 150만t 단지**",
+      "toc": "인도 BPCL, 안드라프라데시 정유·석유화학 단지 투자 승인…에틸렌 연 150만t 크래커, 2032년 7월 상업 가동",
+      "orig": "India’s BPCL to build Rs1.27tn refinery, petrochemical complex in Andhra Pradesh",
+      "why": "인도향 폴리머 수출 수요의 중장기 변화 점검",
+      "key": {
+        "value": "1.5 Mt/y",
+        "label": "신규 크래커 에틸렌 능력"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "half": true,
+          "items": [
+            {
+              "value": "1.5",
+              "unit": "Mt/y",
+              "label": "혼합원료 크래커 에틸렌 능력",
+              "hi": true
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "half": true,
+          "items": [
+            {
+              "value": "9",
+              "unit": "Mt/y",
+              "label": "원유 정제 능력"
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "BPCL 라마야파트남 신규 단지 · 안드라프라데시",
+          "items": [
+            {
+              "k": "DECISION",
+              "v": "BPCL 투자 승인",
+              "sub": "11월 28일 거래소 공시",
+              "tone": "ok"
+            },
+            {
+              "k": "START",
+              "v": "2032년 7월 상업 가동 예정",
+              "tone": "warn"
+            },
+            {
+              "k": "APPROVAL",
+              "v": "인도 내각 경제위원회 승인 남음",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "인도 석유화학 수요의 약 25%를 현재 수입으로 충당"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "ICIS",
+          "title": "India’s BPCL to build Rs1.27tn refinery, petrochemical complex in Andhra Pradesh",
+          "url": "https://www.icis.com/explore/resources/news/2026/11/30/11243871/indias-bpcl-to-build-rs1-27tn-refinery-petrochemical-complex-in-andhra-pradesh",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "chemical",
+      "topic": "supply",
+      "src": "reu-pemex-salina-cruz-quake",
+      "headline": "멕시코 규모 6.8 지진\n**Pemex 정유 일부 중단**",
+      "toc": "멕시코 남부 규모 6.8 지진…Pemex, Salina Cruz 정유공장 일부 설비 예방 차원 가동 중단",
+      "orig": "Powerful quake hits southern Mexico, Pemex halts some refinery units",
+      "why": "멕시코 정유 차질 여부와 재가동 확인",
+      "key": {
+        "value": "규모 6.8",
+        "label": "멕시코 치아파스주 지진"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "Pemex Salina Cruz 정유공장 · 오악사카주",
+          "items": [
+            {
+              "k": "STATUS",
+              "v": "일부 설비 예방적 가동 중단",
+              "tone": "alert"
+            },
+            {
+              "k": "DAMAGE",
+              "v": "설비 피해 감지 안 됨",
+              "sub": "Pemex 발표",
+              "tone": "ok"
+            },
+            {
+              "k": "RESTART",
+              "v": "당일 중 재가동 예상",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "139,000",
+              "unit": "b/d",
+              "label": "Salina Cruz 처리량 (약) · 멕시코 2위",
+              "hi": true
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "진원 깊이 145km, 쓰나미 경보는 발령되지 않음"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Reuters",
+          "title": "Powerful quake hits southern Mexico, Pemex halts some refinery units",
+          "url": "https://www.investing.com/news/commodities-news/powerful-quake-hits-southern-mexico-pemex-halts-some-refinery-units-5056381",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "type": "closing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "inv-arcelormittal-sa-idc",
+      "publisher": "Investing.com",
+      "title": "ArcelorMittal sells majority South Africa stake to IDC",
+      "date": "2026-11-30",
+      "time": "03:39",
+      "accessed": "2026-12-01",
+      "url": "https://www.investing.com/news/stock-market-news/arcelormittal-sells-majority-south-africa-stake-to-idc-93CH-5055142",
+      "evidence": [
+        "ArcelorMittal (NYSE:MT) has agreed to sell a majority stake in its South African unit to the Industrial",
+        "Development Corporation (IDC), a South African state-owned development finance institution,",
+        "in a deal aimed at recapitalizing the business.",
+        "Once the transaction is complete, the IDC will hold approximately 78% of AMSA, while ArcelorMittal will retain",
+        "a 22% stake for an initial period of at least three years.",
+        "The agreement includes reciprocal put and call options after three years, which could allow the IDC",
+        "to acquire ArcelorMittal's remaining 22% stake.",
+        "ArcelorMittal said the deal is designed to strengthen AMSA's balance sheet and support its",
+        "long-term financial and operational sustainability.",
+        "Upon completion, AMSA will be removed from ArcelorMittal's consolidated financial results,",
+        "AMSA will also be delisted from the Johannesburg Stock Exchange."
+      ]
+    },
+    {
+      "id": "icis-bpcl-andhra-complex",
+      "publisher": "ICIS",
+      "title": "India’s BPCL to build Rs1.27tn refinery, petrochemical complex in Andhra Pradesh",
+      "date": "2026-11-30",
+      "accessed": "2026-12-01",
+      "url": "https://www.icis.com/explore/resources/news/2026/11/30/11243871/indias-bpcl-to-build-rs1-27tn-refinery-petrochemical-complex-in-andhra-pradesh",
+      "evidence": [
+        "investment to build a greenfield refinery and petrochemical complex at Ramayapatnam in Andhra Pradesh,",
+        "including a mixed-feed cracker with a 1.5 million tonne/year ethylene capacity.",
+        "The integrated project will include a 9 million tonne/year crude refinery and downstream petrochemical units,",
+        "with a total complex throughput of 10.5 million tonnes/year, BPCL said in a stock-exchange filing dated 28 November.",
+        "It is scheduled to begin commercial operations in July 2032.",
+        "including up to Rs49 billion previously approved and remains subject to approval by India’s",
+        "Cabinet Committee on Economic Affairs and other applicable approvals.",
+        "with around 25% of India’s petrochemical demand currently met through imports."
+      ]
+    },
+    {
+      "id": "reu-pemex-salina-cruz-quake",
+      "publisher": "Reuters",
+      "via": "Investing.com",
+      "title": "Powerful quake hits southern Mexico, Pemex halts some refinery units",
+      "date": "2026-11-30",
+      "time": "10:38",
+      "accessed": "2026-12-01",
+      "url": "https://www.investing.com/news/commodities-news/powerful-quake-hits-southern-mexico-pemex-halts-some-refinery-units-5056381",
+      "evidence": [
+        "MEXICO CITY, Nov 30 (Reuters) - A strong magnitude 6.8 earthquake struck the southern Mexican state of Chiapas",
+        "The earthquake struck 8.2 kilometers (5.1 miles) west-northwest of Nuevo Mexico in Chiapas state at a depth of",
+        "145 kilometers, according to the US Geological Survey.",
+        "Mexican state energy company Pemex said in a statement that it had not detected damages to its vast and sprawling",
+        "infrastructure, but that some units of its refinery in Salina Cruz had been suspended preemptively.",
+        "It added that it expected to resume operations during the day.",
+        "The Salina Cruz refinery on the Pacific coastline in Oaxaca state is the country's second-busiest, processing",
+        "nearly 139,000 barrels per day, Pemex data shows.",
+        "The Mexican navy said no tsunami alert had been issued."
+      ]
+    }
+  ],
+  "caption": "11월 30일(현지) 외신 보도 기준 원재료 뉴스 3건.\n\n1) ArcelorMittal, 남아공 법인(AMSA) 지분 과반을 국영 개발금융기관 IDC에 매각 합의. 완료 후 IDC 약 78%, ArcelorMittal 22%(최소 3년 보유)이며 AMSA는 요하네스버그 증시 상장 폐지 (Investing.com)\n2) 인도 BPCL, 안드라프라데시주 라마야파트남 정유·석유화학 단지 투자 승인. 에틸렌 연 150만t 혼합원료 크래커·원유 정제 연 900만t, 2032년 7월 상업 가동 예정 (ICIS)\n3) 멕시코 남부 치아파스주 규모 6.8 지진으로 Pemex Salina Cruz 정유공장 일부 설비 예방적 가동 중단. 피해는 감지되지 않았고 당일 재가동 예상 (Reuters)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": [
+    "원자재",
+    "철강",
+    "석유화학",
+    "에틸렌",
+    "정유"
+  ]
+}

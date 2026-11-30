@@ -1,0 +1,13 @@
+- 05:04 0단계: 준비 완료 (python3→3.13, Chromium 1243을 1255 경로에 링크). 2026-12-01 미게시·미넘김 확인
+- 05:04 [루틴] 발행함 수집 자료 받음 (Cowork 2026-12-01T03:15:00+09:00): 채널 64개·항목 211건, 원문 발췌 10개
+- 05:05 1A단계: 발행함 feeds/2026-12-01 수신 (feed.json·raw.json·원문 발췌 10건, Cowork 03:15 작성). pickup.py ✓ 채널 64개·항목 211건
+- 05:07 2단계: collect.py 완료. 자동 묶음 c2(사우디 최저한세 ↔ 사우디 원유 싱가포르 저장)는 다른 사건이라 단독으로 봄
+- 05:10 3단계 선정:
+  - steel: ArcelorMittal 남아공 법인 IDC 매각 — 여러 매체 2곳 (WSJ·Investing.com), 근거 Investing.com 본문
+  - resin: 인도 BPCL 정유·석화 단지 투자 승인 — 단독 보도 — 메이커 신규 프로젝트·투자 결정 (에틸렌 150만t/년 크래커, 2032년 7월 가동, ICIS)
+  - chemical: 멕시코 규모 6.8 지진, Pemex Salina Cruz 정유 일부 설비 예방 중단 — 단독 보도 — 공급 차질·가동 중단 (Reuters via Investing.com)
+  - nonferrous: 비움 — 범위 안 허용 매체에서 본문을 읽을 수 있는 기사 없음 (MINING.COM client_error, Nussir 원문 미확인)
+  - 뺀 후보: AP OPEC+ 7개국 소그룹 회의(전날 호 OPEC+ 2027 결정 연기와 같은 흐름·새 결정 없음), 英 후판 반덤핑 분석(snm, steel 자리는 coverage 2곳 뉴스 우선), 배관재 증산(유료·익명 기업), LG화학 印 EP 증설(resin 1자리, 점수 순 BPCL), 사우디 최저한세(초안 의견수렴 단계), 싱가포르 화학 생산 통계(가격 외 통계이나 우선순위 낮음), EIA 캘리포니아(분석 기사), 고려아연 상속세(원재료 아님)
+- 05:12 5·6단계: posts/2026-12-01_brief.json (No.63, 3건) render --check 오류 0, 경고 2(단독 보도 기록 요청 → 위에 기록). 렌더 5장 다크, JPG 5장 육안 확인 이상 없음
+- 전날 게시 실패: issues/2026-11-30/ready.json 있으나 published/2026-11-30.json 없음. Actions 'Publish to Instagram'(11-29 20:06Z) 실패, 'Instagram token check'(11-30 09:09Z) 실패 — IG 토큰 만료("Session has expired on Sunday, 29-Nov-26 02:41:39 PST"). 토큰 갱신 전엔 오늘 호도 게시 실패 예상. 사용자에게 휴대폰 알림 보냄
+- 환경 메모: python3(3.11)에 playwright 없음 → python3.13 사용, Chromium 1243을 1255 경로에 링크해 실행
