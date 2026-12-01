@@ -1,0 +1,58 @@
+source_id: icis-skorea-nov-petchem-exports
+url: https://www.icis.com/explore/resources/news/2026/12/01/11244102/s-korea-nov-petrochemical-exports-rise-36-8-outlook-risks-persist
+fetched_at: 2026-12-02T03:03:04+09:00
+method: WebFetch (Cowork)
+extract: exact quotes only (WebFetch quote limit; body partial)
+
+HEADLINE: S Korea Nov petrochemical exports rise 36.8%; outlook risks persist
+PUBLISHED: 1st December 2026
+ATTRIBUTION: "Nurluqman Suratman" (byline). Dateline: "SINGAPORE (ICIS)–". Site: "ICIS Explore".
+QUOTES:
+"SINGAPORE (ICIS)–South Korea’s petrochemical exports rose by 36.8% year on year to $4.3 billion in November,"
+"but price volatility and global oversupply could weigh on its overall trade outlook, official data showed on Tuesday."
+"Petroleum product exports increased by 86.7% year on year to $6.1 billion in November,"
+"according to South Korea’s Ministry of Trade, Industry and Resources (MOTIR)."
+"The ministry identified volatility in semiconductor and petrochemical prices"
+"stronger protectionism in the US and the EU, and intensifying competition amid global oversupply as risks to the export outlook."
+"South Korea’s overall exports more than doubled year on year to a monthly record of $121.6 billion in November,"
+"surpassing the previous high recorded in September."
+"Average daily exports, adjusted for the number of working days, rose by 95.9% year on year to $5.3 billion,"
+"remaining above $5 billion for a third consecutive month."
+"Semiconductor exports more than tripled to a record $63 billion in November,"
+"accounting for 51.8% of the country’s total exports."
+"Computer exports increased more than fivefold to $7.1 billion, supported by demand for enterprise solid-state drives,"
+"while electrical equipment shipments increased by more than half."
+"Automobile exports declined by 2.8% to $6.2 billion as lower used-vehicle shipments outweighed"
+"an increase in new-car exports."
+"Exports to China more than doubled to $30.6 billion in November, exceeding $30 billion for the first time."
+"Shipments to the US also more than doubled to $26.2 billion."
+"South Korea’s imports rose by 42.4% year on year to $73 billion in November,"
+"with energy imports increasing by 69% to $14.7 billion, according to MOTIR."
+"Non-energy imports rose by 37% to $58.3 billion."
+"Crude oil import volumes slipped by 0.4% year on year, but the average import unit price jumped by 73%,"
+"pushing the value of crude imports up by 72.3% to $9.6 billion."
+"Among non-energy products, imports of semiconductor manufacturing equipment rose by 54.4% to $2.8 billion,"
+"while petroleum product imports increased by 22.9% to $1.8 billion."
+"The November trade surplus stood at $48.6 billion, widening by $39.1 billion from a year earlier"
+"and marking the third consecutive month in which the surplus exceeded $40 billion."
+"The cumulative trade surplus reached $343.6 billion in January-November, surging from $278.3 billion from the same period a year earlier."
+"The export figures follow the Bank of Korea’s decision in late November to raise its benchmark interest rate"
+"by 25 basis points to 3.25%, its third increase of 2026,"
+"as policymakers responded to stronger-than-expected growth and inflation."
+"The central bank also raised its 2027 economic growth forecast to 4.1% from 2.9%,"
+"citing continued strength in semiconductor demand and investment,"
+"while increasing its 2026 forecast to 3.9% from 3.3%."
+"The strength of the export sector has yet to translate evenly into domestic demand."
+"South Korea’s economy expanded by 1% quarter on quarter and 3.4% year on year in the third quarter,"
+"while private consumption fell by 0.2% quarter on quarter but rose by 1.1% year on year."
+"Annual consumer price inflation stood at 2.8% in October, with core inflation at the same rate."
+"The central bank expects inflation to remain above its 2% target in 2027, forecasting consumer price growth of 2.4%."
+"South Korea’s cumulative merchandise exports exceeded $1 trillion for the first time on 19 November,"
+"becoming the fourth country to cross the annual threshold."
+"Germany and the US first exceeded $1 trillion in annual merchandise exports in 2006,"
+"followed by China in 2007 and South Korea in 2026."
+"This is a valuable achievement achieved by overcoming numerous crises such as the Middle East war, oil turmoil,"
+"foreign exchange crisis and global financial crisis, and is the result of the united efforts of businesspeople"
+"To sustain the current strong export momentum, it is important to narrow the gap among large companies,"
+"small and medium-sized enterprises and mid-sized companies"
+"while strengthening the competitiveness of non-semiconductor products,"
