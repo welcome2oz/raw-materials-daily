@@ -1,0 +1,10 @@
+- 05:03 0단계: 2026-12-03 미게시·미넘김 확인. setup.sh — python3(3.11)에 playwright 1.65 설치돼 사전설치 Chromium(1243)과 불일치 → `python3 -m pip install playwright==1.63.0`, Pillow(_imaging) 오류 → `--ignore-installed pillow` 로 해결, Chromium 실행 확인
+- 05:08 1A단계: 발행함 feeds/2026-12-03 수신 (Cowork 03:25 작성, 채널 64개·항목 762건, 원문 발췌 3건 — WebFetch 인용 제한으로 부분 발췌). pickup.py ✓
+- 05:09 2단계: collect.py 완료. 2곳 이상 함께 보도 뉴스 없음
+- 05:20 3단계 선정:
+  - resin: SABIC, 유럽 자회사(에틸렌·프로필렌·PE·PP) AEQUITA 매각 12/1 완료, Velogy 일부로 운영·SABIC-Velogy 유통 계약 — 단독 보도 — 메이커 인수·매각(M&A 완료). ICIS (Cowork 발췌 icis-sabic-aequita)
+  - steel·nonferrous·chemical: 비움
+  - 뺀 후보: 스틸데일리 호아팟-포스코베트남 열연 66만톤·영국 EU산 STS CBAM 면제·中 STS 12월 생산 확대·EEC 우크라이나 STS 강관 AD 연장(WebFetch 결과 '유료회원 전용기사' — 본문 없음), 철강금속신문 SST 잉곳(WebFetch 오류 페이지로 리다이렉트), Investing.com 'Saudi Arabia to store crude oil in Singapore'(PUBLISHED Oct 26, 2026 — 범위 밖), Fastmarkets US HRC outages(August 21, 2026 — 범위 밖), ICIS UK PET·rPET 세이프가드(정부 승인 대기·미시행 — 결정·시행 아님, 레진 1건 한도), EIA Nevada 연료(해설 기사, 새 사실 없음), mining.com Oman 구리 제련(루틴 WebFetch 불가·게재일 미확인), Trading Economics 알루미늄(가격 기사), 이데일리 포스코 단체교섭(노사, 공급 사실 없음)·현대제철-한수원 기술 협력(공급 사실 없음)
+  - WebSearch 보충(구리 제련·크래커 중단) — 범위 안 허용 매체 기사 못 찾음
+- 05:25 5·6단계: posts/2026-12-03_brief.json (No.63, 1건). render --check: 원문 제목 '$500m' 이 가격 표현으로 걸려 news 슬라이드 orig 줄 제거(출처 장에는 원문 제목 그대로) → 오류 0 (경고: 단독 보도 기록 요청). 렌더 3장 다크, JPG 3장 육안 확인 이상 없음
+- 게시 실패 지속: issues/2026-11-30·12-01·12-02 ready.json 있으나 published 없음 (전날 기록: IG 토큰 만료 추정). 12-02 호도 No.63 이었음 — 게시 안 된 호는 호수에 안 세는 next_issue 기준으로 오늘도 No.63
