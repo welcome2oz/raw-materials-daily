@@ -1,0 +1,287 @@
+{
+  "id": "2026-12-04-brief",
+  "date": "2026-12-04",
+  "issue": 63,
+  "category": "brief",
+  "topic": "tariff",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "EU CBAM 대상\n**가공품 417개 확대**",
+      "sub": "12월 3일(현지) 국내외 보도 기준\n오늘의 원재료 뉴스 3건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "nonferrous",
+      "topic": "tariff",
+      "src": "snm-eu-cbam-417",
+      "headline": "EU CBAM 대상\n**가공품 417개 확대**",
+      "toc": "EU, 2028년 1월부터 CBAM 적용 범위를 철강·알루미늄 가공제품 417개 품목으로 확대하는 개정안 합의",
+      "orig": "EU, 2028년부터 CBAM 적용 범위 417개 철강·알루미늄 가공제품으로 확대",
+      "why": "EU向 알루미늄·철강 가공품 공급망의 2028년 CBAM 대응 점검",
+      "key": {
+        "value": "417개",
+        "label": "CBAM 확대 대상 철강·알루미늄 가공제품(CN코드)"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "EU CBAM · 적용 범위 확대 일정",
+          "items": [
+            {
+              "k": "DEC 1",
+              "v": "이사회·의회 개정안 합의 발표",
+              "tone": "warn"
+            },
+            {
+              "k": "2028.1.1",
+              "v": "가공제품 417개로 적용 범위 확대",
+              "tone": "alert"
+            },
+            {
+              "k": "2028.7.1",
+              "v": "CBAM 인증서 제출 의무",
+              "sub": "준수 책임은 판매자",
+              "tone": "alert"
+            },
+            {
+              "k": "NEXT",
+              "v": "의회·이사회 승인 거쳐 공식 채택"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "5",
+              "unit": "% 이상",
+              "label": "제품 총비용 중 탄소 관련 비용"
+            },
+            {
+              "value": "10",
+              "unit": "% 이상",
+              "label": "EU 시장 규모 중 수입 물량"
+            },
+            {
+              "value": "15",
+              "unit": "만 톤 이상",
+              "label": "생산과정 이산화탄소 배출량"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "선정 제품의 철강·알루미늄 합산 함량은 평균 약 80%"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "철강금속신문",
+          "title": "EU, 2028년부터 CBAM 적용 범위 417개 철강·알루미늄 가공제품으로 확대",
+          "url": "http://www.snmnews.com/news/articleView.html?idxno=578254",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "steel",
+      "topic": "tariff",
+      "src": "snm-hgi-hscode",
+      "headline": "中 HGI 유입에\n**HS코드 분리 건의**",
+      "toc": "국내 철강사, 열연 원판 HGI와 냉연 원판 용융아연도금강판의 HS코드 분리를 정부에 건의…재경부 검토 단계",
+      "orig": "[단독] 中 HGI 공세에 철강업계 '공동전선'…HS코드 분리 정부 건의",
+      "why": "중국산 HGI 수입 물량과 HS코드 개정 결과 점검",
+      "key": {
+        "value": "약 4만 톤",
+        "label": "9월 중국산 HGI 수입량(본지 추산)"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "4",
+              "unit": "만 톤",
+              "label": "9월 중국산 HGI 수입량(추산)",
+              "hi": true
+            },
+            {
+              "value": "3",
+              "unit": "만 톤",
+              "label": "10월 중국산 HGI 수입량(추산)"
+            },
+            {
+              "value": "40",
+              "unit": "만 톤 안팎",
+              "label": "제조사 예상 연간 수입 규모",
+              "est": true
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "HGI · HS코드 분리 건의 진행",
+          "items": [
+            {
+              "k": "AUG–SEP",
+              "v": "철강협회, 제조사 의견 취합해 산업통상부 제출"
+            },
+            {
+              "k": "NOW",
+              "v": "재정경제부 검토 단계",
+              "tone": "warn"
+            },
+            {
+              "k": "2028.1.1",
+              "v": "발효 목표로 내년부터 개정 작업",
+              "sub": "개별 품목 개정 여부는 확답 어렵다는 입장"
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "철강금속신문",
+          "title": "[단독] 中 HGI 공세에 철강업계 '공동전선'…HS코드 분리 정부 건의",
+          "url": "http://www.snmnews.com/news/articleView.html?idxno=578250",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "resin",
+      "topic": "maker",
+      "src": "icis-res-pyrolysis-italy",
+      "headline": "伊 RES 열분해유\n**공장 준공**",
+      "toc": "이탈리아 RES, 열분해유 공장 준공…폐플라스틱 투입 연 2만 톤, Shell과 다년 공급 계약",
+      "orig": "RES inaugerates 15,000 tonnes/year Italy pyrolysis oil plant",
+      "why": "유럽 화학적 재활용 원료 공급 확대 흐름 점검",
+      "key": {
+        "value": "20,000",
+        "label": "연간 폐플라스틱 투입 능력(톤)"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "RES · 이탈리아 열분해유 공장",
+          "items": [
+            {
+              "k": "PLANT",
+              "v": "Pettoranello del Molise 공장 준공",
+              "tone": "ok"
+            },
+            {
+              "k": "CONTRACT",
+              "v": "Shell과 다년 공급 계약"
+            },
+            {
+              "k": "MAR 2027",
+              "v": "Shell向 첫 선적 예정",
+              "tone": "warn"
+            },
+            {
+              "k": "MARKET",
+              "v": "2026년 유럽 열분해유 수요 제한적"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "20,000",
+              "unit": "톤/년",
+              "label": "폐플라스틱 투입 능력",
+              "hi": true
+            },
+            {
+              "value": "25",
+              "unit": "명",
+              "label": "현장 고용 인원"
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "ICIS",
+          "title": "RES inaugerates 15,000 tonnes/year Italy pyrolysis oil plant",
+          "url": "https://www.icis.com/explore/resources/news/2026/12/03/11244469/res-inaugerates-15000-tonnes-year-italy-pyrolysis-oil-plant",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "type": "closing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "snm-eu-cbam-417",
+      "publisher": "철강금속신문",
+      "title": "EU, 2028년부터 CBAM 적용 범위 417개 철강·알루미늄 가공제품으로 확대",
+      "date": "2026-12-03",
+      "time": "08:31",
+      "accessed": "2026-12-04",
+      "url": "http://www.snmnews.com/news/articleView.html?idxno=578254",
+      "evidence": [
+        "유럽연합 이사회와 유럽의회는 12월 1일(현지시간) 2028년 1월 1일부터 탄소국경조정메커니즘(CBAM)의 적용 범위를 417개 철강 및 알루미늄 가공제품으로 확대하는 개정안에 합의했다고 발표했다.",
+        "이번 CBAM 대상 확대 조치는 417개의 공통 품목 코드(CN코드)를 대상으로 하며, 기후에 미치는 영향이 가장 크고 탄소 누출 위험이 가장 높은 제품들을 겨냥했다.",
+        "우선 탄소 관련 비용이 제품 총비용의 최소 5%를 차지해야 하고, 수입 물량이 EU 시장 규모의 최소 10%를 차지해야 하며, 생산과정에서 발생하는 이산화탄소 배출량이 최소 15만 톤 이상이다.",
+        "선정된 제품 대다수는 EU 내 산업 공급망에서 사용되며, 철강과 알루미늄을 합한 함량이 평균 약 80%에 달한다.",
+        "또한 2028년 7월 1일부터는 EU로 수입되는 CBAM 적용 대상 상품에 대해 가격과 무관하게 CBAM 인증서를 제출해야 하며, 이를 준수할 책임이 판매자에게 부여된다.",
+        "한편 이번 임시 합의안은 이제 유럽의회와 이사회의 승인을 거쳐 공식적으로 채택되어야 한다."
+      ]
+    },
+    {
+      "id": "snm-hgi-hscode",
+      "publisher": "철강금속신문",
+      "title": "[단독] 中 HGI 공세에 철강업계 '공동전선'…HS코드 분리 정부 건의",
+      "date": "2026-12-03",
+      "time": "05:00",
+      "accessed": "2026-12-04",
+      "url": "http://www.snmnews.com/news/articleView.html?idxno=578250",
+      "evidence": [
+        "국내 제조사들이 한국철강협회를 통해 품목번호 분리를 정부에 건의했으며 관련 내용은 현재 재정경제부 검토 단계에 있는 것으로 파악됐다.",
+        "철강금속신문 취재를 종합하면 한국철강협회는 지난 8월 말부터 9월 초까지 HS코드 개정 관련 제조사 의견을 취합해 산업통상부에 제출했다.",
+        "국내 제조사들은 당시 열연 원판을 사용한 HGI와 냉연 원판을 사용한 용융아연도금강판 간 품목번호 분리를 요구했다.",
+        "본지 취재를 종합하면 올해 9월 중국산 HGI 수입량은 약 4만 톤, 10월에는 약 3만 톤에 달한 것으로 추산된다.",
+        "국내 제조사들은 비수기를 제외하면 월 3만5,000톤 이상 유입될 가능성이 크며, 연간 수입 규모도 40만 톤 안팎에 이를 수 있다고 보고 있다.",
+        "재경부 관계자는 2일 본지와 통화에서 2028년 1월 1일 발효를 목표로 내년부터 개정 작업을 진행할 예정이라고 설명했다.",
+        "다만 재경부는 현 단계에서 개별 품목 개정 여부를 확답하기 어렵다는 입장이다."
+      ]
+    },
+    {
+      "id": "icis-res-pyrolysis-italy",
+      "publisher": "ICIS",
+      "title": "RES inaugerates 15,000 tonnes/year Italy pyrolysis oil plant",
+      "date": "2026-12-03",
+      "time": "",
+      "accessed": "2026-12-04",
+      "url": "https://www.icis.com/explore/resources/news/2026/12/03/11244469/res-inaugerates-15000-tonnes-year-italy-pyrolysis-oil-plant",
+      "evidence": [
+        "RES inaugerates 15,000 tonnes/year Italy pyrolysis oil plant",
+        "LONDON (ICIS)–Recupero Etico Sostenibile S.p.A. (RES) has inaugurated its new pyrolysis oil plant in Pettoranello del Molise, Italy",
+        "The plant has an input plastic waste capacity of 20,000 tonnes/year",
+        "the material will be supplied to Shell, with whom RES has entered into a multi-year contract.",
+        "The first pyrolysis oil shipment to Shell is expected to take place in March 2027",
+        "The site employs 25 workers.",
+        "Demand for Europe pyrolysis oil has been limited during 2026 to date"
+      ]
+    }
+  ],
+  "caption": "12월 3일(현지) 국내외 보도 기준 원재료 뉴스 3건.\n\n1) EU 이사회·의회, 2028년 1월 1일부터 CBAM 적용 범위를 철강·알루미늄 가공제품 417개 품목(CN코드)으로 확대하는 개정안 합의. 2028년 7월 1일부터 CBAM 인증서 제출 의무(판매자 책임), 의회·이사회 승인 후 공식 채택 (철강금속신문)\n2) 국내 철강사, 한국철강협회 통해 열연 원판 HGI와 냉연 원판 용융아연도금강판의 HS코드 분리를 정부에 건의, 재정경제부 검토 단계. 9월 중국산 HGI 수입량 약 4만 톤·10월 약 3만 톤 추산 (철강금속신문)\n3) 이탈리아 RES, Pettoranello del Molise 열분해유 공장 준공. 폐플라스틱 투입 능력 연 2만 톤, Shell과 다년 계약을 맺고 2027년 3월 첫 선적 예정 (ICIS)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": [
+    "#원자재",
+    "#CBAM",
+    "#철강",
+    "#알루미늄",
+    "#재활용플라스틱"
+  ]
+}
