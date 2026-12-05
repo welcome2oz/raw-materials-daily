@@ -14,5 +14,9 @@
  ],
  "handoff_at": "2026-12-05T05:06:26+09:00",
  "handoff": "routine",
- "publish_at_kst": "07:00"
+ "publish_at_kst": "07:00",
+ "retrigger": {
+  "at": "2026-12-05T10:25+09:00",
+  "reason": "IG_ACCESS_TOKEN 교체 후 재게시 (07:00 게시는 토큰 만료로 실패)"
+ }
 }
