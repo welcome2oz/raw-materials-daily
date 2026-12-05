@@ -1,0 +1,12 @@
+- 05:03 0단계 준비 완료 (미게시·미넘김 확인, setup OK). 전날(12-05) 게시 확인됨
+- 05:04 [루틴] 발행함 수집 자료 받음 (Cowork 2026-12-06T03:31:10+09:00): 채널 64개·항목 796건, 원문 발췌 14개
+- 05:05 [1A] 발행함 수집 자료 받음 (Cowork 2026-12-06T03:31+09:00): 채널 64개·항목 796건, 원문 발췌 14개 → 1단계 생략
+- 05:06 [2단계] collect.py: 후보 72건, 2곳 이상 함께 보도 3묶음(무역의날 훈장 — 인사 기사 제외 / Valero-LYB / Vicuña). 일요일 호 → 지난 7일(11/29~12/06 KST). 다음 호수 64
+- 05:15 [3단계] 선정:
+  - 비철: Investing.com 'BHP, Lundin Mining approve $8.7 bln first stage of Vicuña copper project'(12/2) — 여러 매체 2곳(Investing.com, Reuters 'Why BHP is investing in copper smelting…' 12/3 에서 같은 승인 언급. MINING.COM 기사는 게재일 확인 불가로 coverage 에서 뺌) — 메이커 투자 결정
+  - 스틸: 한국경제 '규제 사각 틈타…中 불량철강 수입 급증'(11/29 17:51 KST) — 단독 보도 — 수급(수입 물량: 1~10월 14만6703t, 지난해 연간치 초과). 가격 비교 문장은 쓰지 않음
+  - 레진: ICIS 'INSIGHT: US ethane output increases…'(12/3) — 단독 보도 — 설비·수급(Energy Transfer 에탄 수출능력 30만 bbl/일 증설 계획, Golden Triangle Polymers 208만t 크래커 2027 본격 가동, Shintech 크래커 2030)
+  - 화공: ICIS 'US Valero closes on purchase of LyondellBasell's Houston refinery'(12/4) — 단독 보도(Yahoo 사본은 Business Wire 보도자료라 coverage 제외) — 설비 인수·재가동(2027년 말 16만5천 bbl/일)
+- 05:15 [3단계] 제외: 이데일리 日 도금강판 반덤핑(11/29·12/2 호와 같은 사건, 수출 통계만 추가 → 재보도), 철강금속신문 美 각관 AD·스틸데일리 특수강봉강 AD·태국 스크랩 규제(유료, 본문 일부/메타 설명뿐), 무역의날 훈장(인사), Reuters BHP 제련 분석(비철 1건 한도), LYB PE 2027 타이트(CFO 전망 코멘트), 美 인허가 개혁법(화공 1건 한도, 원재료 연결 간접), OPEC+ 2027 결정 연기(11/30 호 게시), 후티 사우디 공격·PECOM 화재(원재료 관련성 약함), US Steel Granite City(직접 확인 결과 2025-09 기사), S-Oil 샤힌(링크가 다른 기사로 연결·11/26 게시 사건)
+- 05:25 [6단계] render --check 통과(경고: 단독 보도 3건 기록), 렌더 6장(테마 light), dedup 이상 없음, JPG 6장 확인(잘림·겹침 수정 후). Vicuña 원제목에 투자액($)이 있어 가격 표현 검사에 걸려 orig 줄은 생략
+- 05:26 [8단계] 받은 곳: Cowork 수집 자료 / 뉴스 4건(Investing.com, 한국경제, ICIS×2) / 7단계 push → 07:00 게시 예정
