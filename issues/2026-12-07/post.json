@@ -1,0 +1,215 @@
+{
+ "id": "2026-12-07-brief",
+ "date": "2026-12-07",
+ "issue": 65,
+ "category": "brief",
+ "topic": "maker",
+ "caption": "12월 3일(현지) 외신 보도 기준 원재료 뉴스 2건.\n\n1) BHP, 남호주 Copper South Australia 확장 추진. 위성 광산과 확장 제련소를 연계해 구리 생산 두 배 목표, 최종 결정은 2027년. 2035년까지 연간 구리 생산 200만 톤 회복 목표 (Reuters)\n2) 미국 대통령, 연방 인허가 절차 개혁법(BAAJA) 서명. 환경영향평가 완료 기한을 강제하고 연방 인허가에 대한 소송 제기 기한을 일반적으로 150일로 단축. 파이프라인·송전망 투자와 화학 설비 인허가가 쉬워질 수 있다는 평가 (ICIS)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+ "hashtags": [
+  "#원자재",
+  "#구리",
+  "#제련",
+  "#석유화학",
+  "#인허가"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "TODAY'S RAW MATERIALS NEWS",
+   "title": "BHP 남호주 구리\n**제련 확대 추진**",
+   "sub": "12월 3일(현지) 외신 보도 기준\n오늘의 원재료 뉴스 2건",
+   "toc": true
+  },
+  {
+   "type": "news",
+   "category": "nonferrous",
+   "topic": "maker",
+   "src": "inv-bhp-copper-smelting",
+   "headline": "BHP 남호주 구리\n**제련 확대 추진**",
+   "toc": "BHP, 남호주 구리 증산·제련소 확장 추진…최종 결정 2027년",
+   "orig": "Why BHP is investing in copper smelting as the West retreats",
+   "why": "비중국 구리 제련 능력 변화와 조달처 점검",
+   "key": {
+    "value": "2027년",
+    "label": "Copper South Australia 확장 최종 결정"
+   },
+   "viz": [
+    {
+     "type": "status",
+     "title": "BHP · Copper South Australia",
+     "items": [
+      {
+       "k": "PLAN",
+       "v": "위성 광산 연계·제련소 확장",
+       "sub": "구리 생산 두 배 목표",
+       "tone": "ok"
+      },
+      {
+       "k": "2027",
+       "v": "확장 최종 결정",
+       "tone": "warn"
+      },
+      {
+       "k": "2035",
+       "v": "연간 구리 생산 200만 톤 회복 목표",
+       "sub": "Escondida 생산 감소 대응"
+      },
+      {
+       "k": "RISK",
+       "v": "Northern Water 담수화·파이프라인 사업",
+       "sub": "확장 전제 조건",
+       "tone": "alert"
+      }
+     ]
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "value": "30",
+       "unit": "%",
+       "label": "BHP 예상 2040년 구리 수요 증가",
+       "hi": true
+      },
+      {
+       "value": "2027",
+       "unit": "년",
+       "label": "확장 최종 결정 시점"
+      }
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "Glencore 필리핀 제련소 폐쇄, Trafigura 네덜란드 아연 제련소 가동 중단 등 서방 제련소 이탈"
+    }
+   ],
+   "coverage": [
+    {
+     "publisher": "Reuters",
+     "title": "Why BHP is investing in copper smelting as the West retreats",
+     "url": "https://www.investing.com/news/stock-market-news/why-bhp-is-investing-in-copper-smelting-as-the-west-retreats-5065718",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "category": "chemical",
+   "topic": "regulation",
+   "src": "icis-us-permit-reform-law",
+   "headline": "美 인허가 개혁법\n**대통령 서명**",
+   "toc": "美 연방 인허가 개혁법 서명…화학 설비·파이프라인 인허가 완화",
+   "orig": "FOCUS: US president signs permit-reform bill into law",
+   "why": "美 파이프라인·송전망 투자와 원료 수급 점검",
+   "key": {
+    "value": "150일",
+    "label": "연방 인허가 소송 제기 기한(일반)"
+   },
+   "viz": [
+    {
+     "type": "status",
+     "title": "미국 · BAAJA (인허가 개혁법)",
+     "items": [
+      {
+       "k": "SIGNED",
+       "v": "대통령 서명, 연방 인허가 절차 개혁",
+       "tone": "ok"
+      },
+      {
+       "k": "DIV A",
+       "v": "환경 검토·인허가",
+       "sub": "NEPA·CWA·ESA 개정"
+      },
+      {
+       "k": "DIV B",
+       "v": "송전·에너지 인허가·역사 보존"
+      },
+      {
+       "k": "NEPA",
+       "v": "환경평가·환경영향평가 완료 기한 강제",
+       "tone": "warn"
+      }
+     ]
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "value": "150",
+       "unit": "일",
+       "label": "연방 인허가 소송 제기 기한(일반)",
+       "hi": true
+      }
+     ],
+     "half": true
+    }
+   ],
+   "facts": [
+    {
+     "t": "업계 과잉 설비로 신규 화학 공장 붐은 없을 것이라는 평가"
+    }
+   ],
+   "coverage": [
+    {
+     "publisher": "ICIS",
+     "title": "FOCUS: US president signs permit-reform bill into law",
+     "url": "https://www.icis.com/explore/resources/news/2026/12/03/11244523/focus-us-president-signs-permit-reform-bill-into-law",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "sources": [
+  {
+   "id": "inv-bhp-copper-smelting",
+   "publisher": "Reuters",
+   "via": "Investing.com",
+   "title": "Why BHP is investing in copper smelting as the West retreats",
+   "date": "2026-12-03",
+   "time": "17:32",
+   "accessed": "2026-12-07",
+   "url": "https://www.investing.com/news/stock-market-news/why-bhp-is-investing-in-copper-smelting-as-the-west-retreats-5065718",
+   "evidence": [
+    "aiming to double copper production by linking satellite mines with an expanded smelter",
+    "Those factors make it far more likely BHP will go ahead with its Copper South Australia expansion",
+    "when it makes a final decision in 2027, analysts and investors said.",
+    "as it expects demand will climb 30% by 2040, fuelled by electrification, data centres and AI.",
+    "By 2035, it aims to restore annual output to last year’s level of 2 million metric tons",
+    "as production drops at its biggest mine, Escondida in Chile.",
+    "New smelter capacity in South Australia is central to BHP’s plan.",
+    "Glencore closed its Philippine smelter last year",
+    "Last week Trafigura shut a zinc smelter in the Netherlands.",
+    "a proposed desalination plant and pipeline network needed to reduce Olympic Dam’s reliance on groundwater from the Great Artesian Basin.",
+    "BHP’s expansion depends on the project going ahead, Wiley said."
+   ]
+  },
+  {
+   "id": "icis-us-permit-reform-law",
+   "publisher": "ICIS",
+   "title": "FOCUS: US president signs permit-reform bill into law",
+   "date": "2026-12-03",
+   "time": "",
+   "accessed": "2026-12-07",
+   "url": "https://www.icis.com/explore/resources/news/2026/12/03/11244523/focus-us-president-signs-permit-reform-bill-into-law",
+   "evidence": [
+    "HOUSTON (ICIS)–US President Donald Trump signed on Thursday a bill",
+    "that will reform the federal government’s permitting process",
+    "which could make it easier to develop new chemical plants that require federal permits",
+    "The BAAJA has three divisions.",
+    "Division A addresses environmental review and permitting",
+    "including changes to the National Environmental Policy Act (NEPA)",
+    "the Clean Water Act (CWA) and the Endangered Species Act (ESA).",
+    "Division B covers electric transmission, energy permitting and historic preservation",
+    "The BAAJA establishes enforceable deadlines for completing environmental assessments and environmental impact statements",
+    "It also generally shortens the time available to file lawsuits challenging federal authorizations under the law to 150 days.",
+    "In addition, faster permitting could facilitate investments in pipelines and power lines.",
+    "However, the reforms will not usher a boom in new chemicals plants.",
+    "The industry has excess capacity"
+   ]
+  }
+ ]
+}

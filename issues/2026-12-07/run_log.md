@@ -1,0 +1,10 @@
+- 05:03 0단계 준비 완료 (12-07 미게시·미넘김 확인, setup OK). 전날(12-06) 게시 확인됨(published/2026-12-06.json)
+- 05:05 [1A] 발행함 수집 자료 받음 (Cowork 2026-12-07T03:30+09:00): 채널 65개, 원문 발췌 0개 (Cowork WebFetch 가 본문 대신 요약만 반환 — 125자 인용 한도). raw.json 만 배치
+- 05:06 [2단계] collect.py: 범위 11/30~12/07 KST(월요일 호, 지난 7일). 다음 호수 65. 여러 매체 묶음은 ArcelorMittal 남아공 IDC 매각(12/1 호 게시)뿐
+- 05:10 [직접 수집] 이 루틴의 WebFetch 도 본문 대신 요약을 반환(Yahoo·Fastmarkets), snmnews 는 오류 페이지로 리다이렉트, 스틸데일리 테나리스는 유료. WebSearch 보충(구리·철강·알루미늄·석유화학)에서 범위 안 허용 매체 신규 기사 못 찾음
+- 05:15 [3단계] 선정 (12-06 Cowork 발췌 중 아직 쓰지 않은 원문 발췌 재사용):
+  - 비철: Reuters 'Why BHP is investing in copper smelting as the West retreats'(12/3, via Investing.com) — 단독 보도 — 메이커 투자(Copper South Australia 확장, 최종 결정 2027년, 2035년 200만 t 회복 목표). 12/6 호 Vicuña 의 coverage 로만 기록됐던 기사, 카드 근거로는 처음. 투자액($)은 쓰지 않음
+  - 화공: ICIS 'FOCUS: US president signs permit-reform bill into law'(12/3) — 단독 보도 — 정책·규제 시행(BAAJA 서명, NEPA 기한 강제, 소송 기한 150일)
+- 05:15 [3단계] 제외: Ivanhoe 양극 생산(2026-01-05 기사, 범위 밖·Mining Technology), Fastmarkets HRC 정비(2026-08-21, 범위 밖·가격 내용), US Steel Granite City(2025 기사), ArcelorMittal IDC·日 도금강판 AD(이미 게시), 美 각관 AD·中 특수강봉강 AD·태국 스크랩·테나리스(유료, 본문 일부/메타 설명뿐), LYB PE 2027(전망 코멘트), worldsteel 연감 발간(새 사실 아님), 철근 동절기 감산·YK스틸(본문 못 읽음). 스틸·레진 카테고리 비움
+- 05:20 [6단계] render --check 통과(경고: 단독 보도 2건 기록), 렌더 4장(테마 dark), dedup 이상 없음, JPG 4장 확인
+- 05:21 [8단계] 받은 곳: Cowork 수집 자료(raw) + 12-06 Cowork 원문 발췌 재사용 / 뉴스 2건(Reuters via Investing.com, ICIS) / 7단계 push → 07:00 게시 예정
