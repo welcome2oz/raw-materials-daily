@@ -1,0 +1,11 @@
+- 05:03 [루틴] 발행함 수집 자료 받음 (Cowork 2026-12-08T03:20:00+09:00): 채널 65개·항목 189건, 원문 발췌 3개
+- 05:03 0단계: 미게시·미넘김 확인, setup 완료. 1A: 발행함 feed.json 있음 → pickup ✓ (채널 65, 항목 189, 발췌 3). 다음 호수 No.66
+- 05:10 2단계 collect: 2곳 이상 함께 보도한 뉴스 없음. 채널 대부분 오래된 저장본·mining.com client_error·국내 철강지 본문 유료.
+- 05:15 3~4단계 선정:
+  - 비철: Eldorado Skouries 구리·금 정광 Aurubis Bulgaria 출하 (Investing.com, 12-07 16:44) — 단독 보도 — 공급 계약·조달처 변화(EU 역내 정광 공급), 회사·설비 이름+450km·상업 생산 시점
+  - 레진: Indian Oil 4개 프로젝트 승인 (ICIS, 12-07) — 단독 보도 — 투자 결정(LAB·방향족·그린 암모니아 설비, 능력 수치)
+  - 제외: Reuters 'OPEC+ to continue with current oil output quotas into 2027'(Yahoo UK 전재) — 11-30 호(OPEC+ 2027 결정 연기·1분기 유지)의 재보도 성격, 러시아 부총리 발언뿐 새 결정 없음 → 보수적으로 제외
+  - 제외: Yahoo 'EGA resumes alumina output'(2026-07-10, Mining Technology — 범위 밖·비허용), 한국경제 '한 번 뚫리면 재앙'(사이버 보안, 원재료 수급 사실 아님·본문 원문 미확보), Yahoo 'India Braces for a Steel Export Slump'(404), mining.com 후보 전부(루틴 WebFetch 불가), 스틸데일리·철강금속신문(본문 유료), Petrobras(Yahoo, 발행처 미확인)
+  - 스틸·화공: 읽을 수 있는 범위 안 기사 없음 → 비움
+- 05:25 5~6단계: render --check 통과(오류 0, 단독 보도 경고 2 — 위 기준 기록). '$1.8 billion' 가격 표현 검사로 slide 3 orig 제거·key 를 그린 암모니아 능력으로 변경. 렌더 4장(라이트 테마), JPG 전부 확인. dedup: 중복 없음
+- 8단계 보고: Cowork 수집 자료 사용, 뉴스 2건(Investing.com·ICIS), No.66, 전날(12-07) 게시 정상(published 있음)
