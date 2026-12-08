@@ -1,0 +1,312 @@
+{
+ "id": "2026-12-09-brief",
+ "date": "2026-12-09",
+ "issue": 67,
+ "category": "brief",
+ "topic": "maker",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "TODAY'S RAW MATERIALS NEWS",
+   "title": "美 세 번째 구리 제련소\n**Glencore·FQM과 협의**",
+   "sub": "12월 8일(현지) 국내외 보도 기준\n오늘의 원재료 뉴스 3건",
+   "toc": true
+  },
+  {
+   "type": "news",
+   "category": "nonferrous",
+   "topic": "maker",
+   "src": "reu-us-copper-smelter-talks",
+   "headline": "美 구리 제련소 신설\n**Glencore·FQM 협의**",
+   "toc": "미 정부, Glencore·First Quantum과 앨라배마 구리 제련소 건설 협의 (FT 보도)",
+   "orig": "US in talks with Glencore, First Quantum to build copper smelter, FT reports",
+   "why": "미국 정광 처리처 변화와 정련동 수입 의존 추이 점검",
+   "key": {
+    "value": "앨라배마",
+    "label": "美 세 번째 구리 제련소 후보지"
+   },
+   "viz": [
+    {
+     "type": "status",
+     "title": "미국 구리 제련소 신설 협의 (FT 보도)",
+     "items": [
+      {
+       "k": "TALKS",
+       "v": "미 정부 ↔ Glencore·First Quantum",
+       "sub": "앨라배마, 세 번째 제련 설비",
+       "tone": "warn"
+      },
+      {
+       "k": "NOW",
+       "v": "가동 중 구리 제련소 2곳뿐",
+       "sub": "과거 십수 곳에서 급감",
+       "tone": "alert"
+      },
+      {
+       "k": "FEED",
+       "v": "Cobre Panama 또는 La Granja 물량 처리 가능",
+       "sub": "Cobre Panama는 현재 가동 중단"
+      },
+      {
+       "k": "COMMENT",
+       "v": "Glencore 논평 거부",
+       "sub": "백악관·상무부·FQM 즉시 응답 없음"
+      }
+     ]
+    },
+    {
+     "type": "stats",
+     "src": "inv-us-alabama-copper-smelter",
+     "items": [
+      {
+       "value": "100",
+       "unit": "년+",
+       "label": "기존 두 곳(Rio Tinto·Freeport) 연식",
+       "hi": true
+      }
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "미국은 매년 구리 수요의 약 절반을 수입",
+     "src": "reu-us-copper-smelter-talks"
+    }
+   ],
+   "coverage": [
+    {
+     "publisher": "Reuters",
+     "title": "US in talks with Glencore, First Quantum to build copper smelter, FT reports",
+     "url": "https://www.investing.com/news/stock-market-news/us-in-talks-with-glencore-first-quantum-to-build-copper-smelter-ft-reports-5072529",
+     "date": "2026-12-08"
+    },
+    {
+     "publisher": "Investing.com",
+     "title": "U.S. in talks with Glencore, First Quantum on Alabama copper smelter- FT",
+     "url": "https://www.investing.com/news/stock-market-news/us-in-talks-with-glencore-first-quantum-on-alabama-copper-smelter-ft-93CH-5072562",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "category": "resin",
+   "topic": "tariff",
+   "src": "icis-japan-bpa-add",
+   "headline": "日, 韓·대만산 BPA\n**반덤핑관세 발효**",
+   "toc": "일본, 한국·대만산 비스페놀A(BPA) 5년 반덤핑관세 12월 3일 발효 (LG화학 제외)",
+   "orig": "Japan’s five-year antidumping duties on S Korea, Taiwan BPA start 3 Dec",
+   "why": "한국·대만산 BPA 일본향 물량 감소 시 역내 수급 변화 점검",
+   "key": {
+    "value": "12/3",
+    "label": "日 BPA 5년 반덤핑관세 발효"
+   },
+   "viz": [
+    {
+     "type": "status",
+     "title": "일본 · 한국·대만산 BPA 반덤핑관세",
+     "items": [
+      {
+       "k": "EFFECTIVE",
+       "v": "12월 3일 발효 · 5년",
+       "tone": "alert"
+      },
+      {
+       "k": "SCOPE",
+       "v": "한국 1개사 · 대만 2개사",
+       "sub": "한국 LG화학은 면제"
+      },
+      {
+       "k": "11/20",
+       "v": "관세·외환심의회 부과 권고"
+      },
+      {
+       "k": "OUTLOOK",
+       "v": "한국·대만발 일본 수입 감소 예상",
+       "tone": "warn"
+      }
+     ]
+    },
+    {
+     "type": "split",
+     "title": "일본 BPA 수입 국가별 비중 (2026년 1~10월, 약 103,000톤)",
+     "unit": "%",
+     "parts": [
+      {
+       "label": "한국",
+       "value": 56
+      },
+      {
+       "label": "대만",
+       "value": 34
+      },
+      {
+       "label": "중국 등",
+       "value": 10,
+       "calc": true
+      }
+     ]
+    }
+   ],
+   "facts": [],
+   "coverage": [
+    {
+     "publisher": "ICIS",
+     "title": "Japan’s five-year antidumping duties on S Korea, Taiwan BPA start 3 Dec",
+     "url": "https://www.icis.com/explore/resources/news/2026/12/08/11244916/japans-five-year-antidumping-duties-on-s-korea-taiwan-bpa-start-3-dec",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "category": "steel",
+   "topic": "supply",
+   "src": "snm-vietnam-color-steel-imports",
+   "headline": "베트남산 박물 컬러강판\n**10월 수입 급증**",
+   "toc": "中 반덤핑 잠정관세 이후 베트남산 0.5㎜ 미만 컬러강판 수입 급증",
+   "orig": "[이슈] 반도체 공장 6개 분량 ‘행방 묘연’…화재 우려 베트남산 박물 컬러강판, 어디에 쓰였나",
+   "why": "컬러강판 수입 대체 경로와 두께 규격 점검 강화 필요",
+   "key": {
+    "value": "1만6,280톤",
+    "label": "베트남산 컬러강판 1~10월 수입"
+   },
+   "viz": [
+    {
+     "type": "stats",
+     "items": [
+      {
+       "value": "1만3,780",
+       "unit": "t",
+       "label": "0.5㎜ 미만 제품 (84.64%)",
+       "hi": true
+      },
+      {
+       "value": "86.4",
+       "unit": "%",
+       "label": "中 잠정 AD 이후 수입 비중"
+      }
+     ]
+    },
+    {
+     "type": "status",
+     "title": "베트남산 컬러강판 월별 수입 (한국철강협회)",
+     "items": [
+      {
+       "k": "7월",
+       "v": "1,040톤"
+      },
+      {
+       "k": "8월",
+       "v": "1,233톤"
+      },
+      {
+       "k": "9월",
+       "v": "1,629톤",
+       "tone": "warn"
+      },
+      {
+       "k": "10월",
+       "v": "3,736톤",
+       "tone": "alert"
+      }
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "건축법령상 복합 마감재 강판 기준 0.5㎜ 이상",
+     "src": "snm-vietnam-color-steel-imports"
+    }
+   ],
+   "coverage": [
+    {
+     "publisher": "철강금속신문",
+     "title": "[이슈] 반도체 공장 6개 분량 ‘행방 묘연’…화재 우려 베트남산 박물 컬러강판, 어디에 쓰였나",
+     "url": "http://www.snmnews.com/news/articleView.html?idxno=578425",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "sources": [
+  {
+   "id": "reu-us-copper-smelter-talks",
+   "publisher": "Reuters",
+   "via": "Investing.com",
+   "title": "US in talks with Glencore, First Quantum to build copper smelter, FT reports",
+   "date": "2026-12-08",
+   "accessed": "2026-12-09",
+   "url": "https://www.investing.com/news/stock-market-news/us-in-talks-with-glencore-first-quantum-to-build-copper-smelter-ft-reports-5072529",
+   "evidence": [
+    "The US government is in talks with Glencore and First Quantum to build a copper smelter",
+    "The mining companies have discussed helping to build the country’s third copper smelting facility",
+    "Glencore declined to comment.",
+    "The White House, the US Commerce Department and First Quantum did not immediately respond to a request for comment.",
+    "The US imports roughly half of its copper needs each year and only has two operational copper smelters",
+    "The new facility could process output from First Quantum’s mine in Panama, or from the La Granja copper project",
+    "The company has been in talks with the Panamanian government about reopening its Cobre Panama mine"
+   ]
+  },
+  {
+   "id": "inv-us-alabama-copper-smelter",
+   "publisher": "Investing.com",
+   "title": "U.S. in talks with Glencore, First Quantum on Alabama copper smelter- FT",
+   "date": "2026-12-08",
+   "accessed": "2026-12-09",
+   "url": "https://www.investing.com/news/stock-market-news/us-in-talks-with-glencore-first-quantum-on-alabama-copper-smelter-ft-93CH-5072562",
+   "evidence": [
+    "The U.S. government is in discussions with Glencore and First Quantum Minerals to build a third copper smelter in Alabama",
+    "The U.S. currently operates only two primary copper smelters, a sharp drop from more than a dozen in the past.",
+    "Both existing sites, owned by Rio Tinto and Freeport-McMoRan, are more than 100 years old.",
+    "The new smelter could process copper from First Quantum’s currently idle mine in Panama"
+   ]
+  },
+  {
+   "id": "icis-japan-bpa-add",
+   "publisher": "ICIS",
+   "title": "Japan’s five-year antidumping duties on S Korea, Taiwan BPA start 3 Dec",
+   "date": "2026-12-08",
+   "accessed": "2026-12-09",
+   "url": "https://www.icis.com/explore/resources/news/2026/12/08/11244916/japans-five-year-antidumping-duties-on-s-korea-taiwan-bpa-start-3-dec",
+   "evidence": [
+    "Japan’s antidumping duties (ADDs) on bisphenol A (BPA) imports from South Korea and Taiwan took effect on 3 December",
+    "The ADDs will apply to one company in South Korea and two companies in Taiwan",
+    "On 20 November, the Japan Customs and Foreign Exchange Council recommended the imposition of the ADDs",
+    "with exemption of South Korean producer LG Chem.",
+    "With the implementation of the ADDs, Japan import volumes from South Korea and Taiwan are expected to decrease",
+    "In January-October 2026, Japan’s BPA imports stood at around 103,000 tonnes, 56% of which came from South Korea",
+    "while 34% were from Taiwan, with the balance from China, according to ICIS data."
+   ]
+  },
+  {
+   "id": "snm-vietnam-color-steel-imports",
+   "publisher": "철강금속신문",
+   "title": "[이슈] 반도체 공장 6개 분량 ‘행방 묘연’…화재 우려 베트남산 박물 컬러강판, 어디에 쓰였나",
+   "date": "2026-12-08",
+   "time": "05:00",
+   "accessed": "2026-12-09",
+   "url": "http://www.snmnews.com/news/articleView.html?idxno=578425",
+   "evidence": [
+    "올해 6월 중국산 컬러강판에 대한 반덤핑 잠정관세 부과 이후 베트남산 박물 컬러강판이 국내로 쏟아지고 있다.",
+    "한국철강협회 자료에 따르면 올해 1~10월 베트남산 컬러강판 수입량은 1만6,280톤으로 집계됐다.",
+    "특히 0.5㎜ 미만 제품 수입량은 1만3,780톤으로 전체 베트남산 컬러강판 수입량 중 84.64%에 달했다.",
+    "올해 1~10월 수입량 중 86.4%가 중국산 잠정 반덤핑관세 부과 이후에 집중됐다.",
+    "월별로는 7월 1,040톤에서 8월 1,233톤, 9월 1,629톤으로 늘어난 데 이어 10월에는 3,736톤까지 급증했다.",
+    "현행 건축법령은 적용 대상인 강판·심재 복합 마감재에 도금 후 도장 전 기준으로 0.5㎜ 이상 강판을 사용하도록 규정하고 있다.",
+    "철강협회는 올해 국내에 유입된 베트남산 박물 컬러강판 규모를 약 180만㎡로 추산했다."
+   ]
+  }
+ ],
+ "caption": "12월 8일(현지) 국내외 보도 기준 원재료 뉴스 3건.\n\n1) 미국 정부, Glencore·First Quantum과 앨라배마에 세 번째 구리 제련소 건설 협의 (FT 보도 인용). 미국은 구리 수요의 약 절반을 수입하고 가동 중인 제련소는 2곳뿐. 신규 설비는 First Quantum의 파나마 광산 또는 La Granja 프로젝트 물량을 처리할 수 있음. Glencore 논평 거부 (Reuters·Investing.com)\n2) 일본, 한국·대만산 비스페놀A(BPA)에 5년 반덤핑관세 12월 3일 발효. 한국 1개사·대만 2개사 대상, LG화학은 면제. 2026년 1~10월 일본 BPA 수입 약 10.3만 톤 중 한국 56%·대만 34% (ICIS)\n3) 中 컬러강판 반덤핑 잠정관세(6월) 이후 베트남산 박물 컬러강판 수입 급증. 1~10월 1만6,280톤 중 0.5㎜ 미만이 1만3,780톤(84.64%), 10월 3,736톤 (철강금속신문, 한국철강협회 자료)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+ "hashtags": [
+  "#원자재",
+  "#구리",
+  "#반덤핑",
+  "#BPA",
+  "#컬러강판"
+ ]
+}
