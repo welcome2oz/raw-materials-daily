@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-11-brief",
+ "date": "2026-12-11",
+ "issue": 69,
+ "category": "brief",
+ "topic": "regulation",
+ "caption": "12월 10일(현지) 국내외 보도 기준 원재료 뉴스 3건.\n\n1) 국가기술표준원, 12월 10일 고시로 열연강판(KS D 3501)·냉연강판(KS D 3512) KS 표준에 원산지 표시 규정 추가. 수입 철강제품 원산지는 한글·한자·영문으로 표시, 대외무역법 기존 기준을 KS 표준에 반영 (철강금속신문)\n2) 기니 국회, 정부와 국영 광산기업 NMC 간 기본 광업협정 비준 법안 통과. 팅길린타 보크사이트 광산 개발부터 철도·캄사르 항만까지 포함, 2031년 연산 120만톤 알루미나 정제소 가동 목표 (철강금속신문)\n3) SK이노베이션, SK인천석유화학 지분 일부 매각 등 사업 포트폴리오 조정 검토 공시 — 구체적으로 정해진 것은 없다고 밝힘. SK인천석화는 원유 정제능력 일 275,000배럴·파라자일렌(PX) 연 1.3백만톤 능력 (ICIS)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+ "hashtags": ["#원자재", "#철강", "#알루미늄", "#보크사이트", "#파라자일렌"],
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "TODAY'S RAW MATERIALS NEWS",
+   "title": "열연·냉연 KS 표준\n**원산지 표시 추가**",
+   "sub": "12월 10일(현지) 국내외 보도 기준\n오늘의 원재료 뉴스 3건",
+   "toc": true
+  },
+  {
+   "type": "news",
+   "category": "steel",
+   "topic": "regulation",
+   "src": "snm-ks-origin-label",
+   "headline": "열연·냉연 KS 표준\n**원산지 표시 추가**",
+   "toc": "국가기술표준원, 열연·냉연강판 KS 표준에 원산지 표시 규정 추가 고시",
+   "orig": "열연·냉연강판 KS 표준에 ‘원산지 표시’ 추가…수입재 관리 강화",
+   "why": "수입 열연·냉연 구매 시 원산지 표시 방식 확인",
+   "key": {"value": "12월 10일", "label": "국가기술표준원 KS 개정 고시"},
+   "viz": [
+    {
+     "type": "status",
+     "title": "KS D 3501(열연) · KS D 3512(냉연) 개정",
+     "items": [
+      {"k": "RULE", "v": "개정 표준에 원산지 표시 규정 추가", "tone": "alert"},
+      {"k": "LANG", "v": "수입 철강제품 원산지 한글·한자·영문 표시 가능"},
+      {"k": "HOW", "v": "제조 단계에서 인쇄·등사·낙인·주조·식각 등으로 표시 원칙"},
+      {"k": "WHERE", "v": "구매 과정에서 쉽게 식별할 수 있는 위치", "tone": "warn"}
+     ]
+    }
+   ],
+   "facts": [
+    {"t": "새 의무 신설보다 대외무역법·대외무역관리규정의 원산지 표시 기준을 KS 표준에 반영", "src": "snm-ks-origin-label"}
+   ],
+   "coverage": [
+    {"publisher": "철강금속신문", "title": "열연·냉연강판 KS 표준에 ‘원산지 표시’ 추가…수입재 관리 강화", "url": "http://www.snmnews.com/news/articleView.html?idxno=578580", "date": "2026-12-10"}
+   ]
+  },
+  {
+   "type": "news",
+   "category": "nonferrous",
+   "topic": "supply",
+   "src": "snm-guinea-bauxite",
+   "headline": "기니, 국영 NMC 협정 비준\n**알루미나 정제소 추진**",
+   "toc": "기니 국회, 국영 NMC 광업협정 비준 — 2031년 연산 120만톤 알루미나 정제소 목표",
+   "orig": "기니, 보크사이트 생산 확대…알루미나 정제소 건설 추진",
+   "why": "기니산 보크사이트·알루미나 공급 구조 변화 점검",
+   "key": {"value": "120만톤", "label": "2031년 가동 목표 알루미나 정제소 연산"},
+   "viz": [
+    {
+     "type": "status",
+     "title": "기니 · 국영 광산기업 NMC 기본 광업협정",
+     "items": [
+      {"k": "STATUS", "v": "기니 국회, 협정 비준 승인 법안 통과", "tone": "alert"},
+      {"k": "SIGNED", "v": "8월 3일 체결"},
+      {"k": "SCOPE", "v": "팅길린타 보크사이트 광산 개발·생산·판매, 철도 운송, 캄사르 항만 운영"},
+      {"k": "TARGET", "v": "2031년 연산 120만톤 알루미나 정제소 가동", "tone": "warn"}
+     ]
+    }
+   ],
+   "facts": [],
+   "coverage": [
+    {"publisher": "철강금속신문", "title": "기니, 보크사이트 생산 확대…알루미나 정제소 건설 추진", "url": "http://www.snmnews.com/news/articleView.html?idxno=578578", "date": "2026-12-10"}
+   ]
+  },
+  {
+   "type": "news",
+   "category": "chemical",
+   "topic": "maker",
+   "src": "icis-sk-incheon-stake",
+   "headline": "SK이노, 인천석화\n**지분 매각 검토**",
+   "toc": "SK이노베이션, SK인천석유화학 지분 일부 매각 검토 공시 — 확정된 것 없음",
+   "orig": "S Korea’s SK Innovation mulls partial stake sale in SK Incheon Petrochem",
+   "why": "국내 PX 공급사 지배구조 변화 여부 점검",
+   "key": {"value": "1.3", "label": "SK인천석화 PX 생산능력(백만t/년)"},
+   "viz": [
+    {
+     "type": "status",
+     "title": "SK이노베이션 · SK인천석유화학",
+     "items": [
+      {"k": "STATUS", "v": "사업 포트폴리오 조정 방안 검토 공시", "tone": "alert"},
+      {"k": "DECISION", "v": "구체적으로 정해진 것 없음"},
+      {"k": "NEXT", "v": "확정 시 또는 1개월 안에 재공시", "tone": "warn"}
+     ]
+    },
+    {
+     "type": "stats",
+     "items": [
+      {"value": "275,000", "unit": "b/d", "label": "원유 정제능력 (CDU 2기 합계, 배럴/일)"},
+      {"value": "1.3", "unit": "백만t/년", "label": "파라자일렌(PX) 생산능력"}
+     ]
+    }
+   ],
+   "facts": [],
+   "coverage": [
+    {"publisher": "ICIS", "title": "S Korea’s SK Innovation mulls partial stake sale in SK Incheon Petrochem", "url": "https://www.icis.com/explore/resources/news/2026/12/10/11245144/s-koreas-sk-innovation-mulls-partial-stake-sale-in-sk-incheon-petrochem", "date": "2026-12-10"}
+   ]
+  },
+  {"type": "closing"}
+ ],
+ "sources": [
+  {
+   "id": "snm-ks-origin-label",
+   "publisher": "철강금속신문",
+   "title": "열연·냉연강판 KS 표준에 ‘원산지 표시’ 추가…수입재 관리 강화",
+   "date": "2026-12-10",
+   "time": "14:22",
+   "accessed": "2026-12-11",
+   "url": "http://www.snmnews.com/news/articleView.html?idxno=578580",
+   "evidence": [
+    "국가기술표준원이 12월 10일 고시한 내용에 따르면 열간 압연 연강판 및 강대 KS D 3501과 냉간 압연 강판 및 강대 KS D 3512 개정 표준에는 원산지 표시 관련 규정이 추가됐다.",
+    "개정 표준에 따르면 수입 철강제품 원산지는 한글이나 한자 또는 영문으로 표시할 수 있다.",
+    "이번 개정은 새로운 원산지 표시 의무를 신설하기보다 기존 대외무역법과 대외무역관리규정에 따른 원산지 표시 기준을 개별 철강제품 KS 표준에도 반영했다는 데 의미가 있다.",
+    "제조 단계에서 인쇄와 등사, 낙인, 주조, 식각 또는 이와 유사한 방식을 활용해 원산지를 표시하는 방식이 원칙이다.",
+    "정상적인 제품 구매 과정에서 쉽게 식별할 수 있는 위치에 표시해야 한다."
+   ]
+  },
+  {
+   "id": "snm-guinea-bauxite",
+   "publisher": "철강금속신문",
+   "title": "기니, 보크사이트 생산 확대…알루미나 정제소 건설 추진",
+   "date": "2026-12-10",
+   "time": "14:05",
+   "accessed": "2026-12-11",
+   "url": "http://www.snmnews.com/news/articleView.html?idxno=578578",
+   "evidence": [
+    "국영 광산기업 NMC 광업협정 비준 승인 2031년 연산 120만톤 규모 알루미나 정제소 가동 목표",
+    "기니 국회는 최근 정부와 NMC 간 기본 광업협정의 비준을 승인하는 법안을 통과시켰다.",
+    "지난 8월 3일 체결된 이번 협정은 팅길린타(Tinguilinta) 보크사이트 광산 개발부터 생산 및 판매, 철도 운송, 캄사르(Kamsar) 항만 운영에 이르기까지"
+   ]
+  },
+  {
+   "id": "icis-sk-incheon-stake",
+   "publisher": "ICIS",
+   "title": "S Korea’s SK Innovation mulls partial stake sale in SK Incheon Petrochem",
+   "date": "2026-12-10",
+   "accessed": "2026-12-11",
+   "url": "https://www.icis.com/explore/resources/news/2026/12/10/11245144/s-koreas-sk-innovation-mulls-partial-stake-sale-in-sk-incheon-petrochem",
+   "evidence": [
+    "SK Innovation said on Thursday it is reviewing options to adjust its business portfolio",
+    "Nothing specific has been decided, the energy and petrochemicals firm said in a regulatory filing",
+    "it would make a further disclosure once details are finalized, or within one month",
+    "SK Incheon Petrochem has two crude distillation units (CDUs) with a combined capacity of 275,000 barrels/day",
+    "The firm also has 1.3 million tonnes/year of paraxylene (PX) capacity, according to the company."
+   ]
+  }
+ ]
+}
