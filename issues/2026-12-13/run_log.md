@@ -1,0 +1,14 @@
+# run_log 2026-12-13
+- 05:03 0단계: 미게시·미넘김 확인, setup 완료, 다음 호수 No.71
+- 05:03 1A단계: 발행함 feeds/2026-12-13 받음 (채널 64·항목 785·발췌 18) → pickup 성공, 1단계 생략
+- 05:15 2단계: collect.py 완료 (게재일 12/06~12/13, 일요일 호 7일 범위)
+- 05:20 3단계 선정:
+  - 스틸: 스틸데일리 '포스코·현대제철 내년 3~4월 후판 설비 보수' — 단독 보도 — 생산·설비·가동(설비 보수·가동 중단 일정)
+  - 비철: Fastmarkets 'American copper project updates…' (Hudbay Copper World 12/8 착공) — 단독 보도 — 신규 프로젝트 착공·생산 목표. 발췌는 루틴 WebFetch로 추가 확인(fm-copper-world.md)
+  - 레진: ICIS 'Malaysia launches EPR framework for packaging waste' — 단독 보도 — 규제 결정·시행 일정
+  - 화공: 비움 (적합 후보 없음)
+  - 뺀 후보: 리오틴토 케네콧·여수 NCC 재편·에코디자인·IEA 12월 OMR·英 후판 쿼터 (12/10~12/12 호에 이미 게시, 새 사실 없음) / 포스코홀딩스 호주 리튬 지분 인수(3곳 보도지만 리튬은 4개 카테고리 밖) / Saudi 원유 싱가포르 저장(본문 게재일 2026-10-26, 범위 밖) / 철강금속신문 냉매 예산 분석(WebFetch 차단 redirect·분석 기사) / UK PET 안전조치(수치·결정 약함, EPR 우선) / GCC-중국(전망) / UNEP 베트남(행사) / CBAM 공제(분석) / 美 열연 AD 재심 대상 기사(새 결정 없음) / 특수강·철스크랩 법안(발의 단계)
+  - Resolution Copper $144 million 문장은 render.py 가격 표현 검사에 걸려 카드에서 제외
+- 05:30 6단계: render --check 오류 0 (경고: 단독 보도 3건 — 위 기준 기록), 렌더 5장(테마 dark), dedup 통과, JPG 5장 육안 확인 이상 없음
+- 05:31 7단계: gh_handoff 실행
+- 보고: 받은 곳 = Cowork 수집 자료(발행함 feeds/2026-12-13). No.71, 뉴스 3건(스틸데일리·Fastmarkets·ICIS). 전날(12/12) 게시 확인됨(published/2026-12-12.json).

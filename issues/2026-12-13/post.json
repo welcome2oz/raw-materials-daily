@@ -1,0 +1,257 @@
+{
+  "id": "2026-12-13-brief",
+  "date": "2026-12-13",
+  "issue": 71,
+  "category": "brief",
+  "topic": "supply",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "포스코·현대제철\n**내년 3~4월 후판 보수**",
+      "sub": "12월 10일~11일(현지) 국내외 보도 기준\n오늘의 원재료 뉴스 3건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "steel",
+      "topic": "supply",
+      "src": "sd-plate-maintenance",
+      "headline": "포스코·현대제철\n**내년 3~4월 후판 보수**",
+      "toc": "포스코 광양·포항, 현대제철 당진 후판 설비 보수 예정",
+      "orig": "포스코·현대제철, 내년 3~4월 후판 설비 보수 집중",
+      "why": "내년 1분기 말 후판 조달 일정 미리 점검",
+      "key": {
+        "value": "3~4월",
+        "label": "포스코·현대제철 후판 설비 보수 시기"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "국내 후판 설비 보수 (2027년)",
+          "items": [
+            {
+              "k": "POSCO",
+              "v": "3월 광양·포항 후판공장 설비 보수",
+              "tone": "warn"
+            },
+            {
+              "k": "GWANGYANG",
+              "v": "광양 후판공장 중수리 7일간",
+              "sub": "올해 10월 약 20일 대보수 실시 → 내년은 중수리만"
+            },
+            {
+              "k": "HYUNDAI",
+              "v": "3월 말~4월 당진 후판 라인 순차 가동 중단",
+              "tone": "alert"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "280만",
+              "unit": "톤",
+              "label": "광양 후판공장 연산 능력",
+              "hi": true
+            },
+            {
+              "value": "7",
+              "unit": "일",
+              "label": "광양 후판공장 내년 3월 중수리 기간"
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "coverage": [
+        {
+          "publisher": "스틸데일리",
+          "title": "포스코·현대제철, 내년 3~4월 후판 설비 보수 집중",
+          "url": "https://www.steeldaily.co.kr/news/articleView.html?idxno=205092",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "nonferrous",
+      "topic": "maker",
+      "src": "fm-copper-world",
+      "headline": "Hudbay Copper World\n**12월 8일 착공**",
+      "toc": "Hudbay, 美 애리조나 Copper World 착공 — 2029년 하반기 첫 생산 목표",
+      "orig": "American copper project updates tackle supply chain, AI demands",
+      "why": "북미 신규 구리 공급원 일정 참고",
+      "key": {
+        "value": "102,000",
+        "label": "Copper World 첫 10년 연간 구리 생산 예상(톤)"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "Hudbay Minerals · Copper World (美 애리조나)",
+          "items": [
+            {
+              "k": "START",
+              "v": "12월 8일 착공",
+              "tone": "alert"
+            },
+            {
+              "k": "JV",
+              "v": "Mitsubishi 30% 합작",
+              "sub": "joint venture (JV) with Mitsubishi (30%)"
+            },
+            {
+              "k": "FIRST",
+              "v": "첫 생산 2029년 하반기 목표 유지",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "102,000",
+              "unit": "톤/년",
+              "label": "첫 10년간 예상 구리 생산",
+              "hi": true
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "coverage": [
+        {
+          "publisher": "Fastmarkets",
+          "title": "American copper project updates tackle supply chain, AI demands",
+          "url": "https://www.fastmarkets.com/insights/american-copper-project-updates-tackle-supply-chain-ai-demands/",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "resin",
+      "topic": "regulation",
+      "src": "icis-malaysia-epr",
+      "headline": "말레이시아 포장재\n**EPR 제도 출범**",
+      "toc": "말레이시아 포장 폐기물 EPR — 2026년 자율, 2030년 의무",
+      "orig": "Malaysia launches EPR framework for packaging waste",
+      "why": "동남아 플라스틱 포장재 규제 일정 점검",
+      "key": {
+        "value": "2030",
+        "label": "말레이시아 포장재 EPR 의무화 시점"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "말레이시아 · 포장 폐기물 EPR 정책 체계",
+          "items": [
+            {
+              "k": "LAUNCH",
+              "v": "포장 폐기물 EPR 정책 체계 출범",
+              "tone": "alert"
+            },
+            {
+              "k": "2026",
+              "v": "자율 시행으로 시작"
+            },
+            {
+              "k": "2030",
+              "v": "의무 시행 전환",
+              "tone": "warn"
+            },
+            {
+              "k": "SCOPE",
+              "v": "플라스틱·종이·금속·음료 카톤 포장",
+              "sub": "연 5톤 이상 시장에 내놓는 기업"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "5",
+              "unit": "톤/년",
+              "label": "플라스틱 등 포장 대상 기준",
+              "hi": true
+            },
+            {
+              "value": "10",
+              "unit": "톤/년",
+              "label": "유리 포장 대상 기준 (회수율 목표 20%)"
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "coverage": [
+        {
+          "publisher": "ICIS",
+          "title": "Malaysia launches EPR framework for packaging waste",
+          "url": "https://www.icis.com/explore/resources/news/2026/12/11/11245376/malaysia-launches-epr-framework-for-packaging-waste",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "type": "closing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sd-plate-maintenance",
+      "publisher": "스틸데일리",
+      "title": "포스코·현대제철, 내년 3~4월 후판 설비 보수 집중",
+      "date": "2026-12-11",
+      "time": "05:00",
+      "accessed": "2026-12-13",
+      "url": "https://www.steeldaily.co.kr/news/articleView.html?idxno=205092",
+      "evidence": [
+        "국내 주요 후판 제조사들이 내년 1분기 말부터 후판 생산설비 보수에 나선다.",
+        "포스코는 3월 광양과 포항 후판공장의 설비 보수를 진행하고, 현대제철도 3월 말부터 4월까지 당진제철소 후판 생산라인의 가동을 순차적으로 중단할 예정이다.",
+        "포스코는 내년 3월 광양 후판공장(연산 280만 톤)의 중수리를 7일간 진행할 예정이다.",
+        "광양 후판공장은 올해 10월 약 20일간 대보수를 실시한 만큼 내년에는 별도의 대보수 없이 중수리만 진행할 계획이다."
+      ]
+    },
+    {
+      "id": "fm-copper-world",
+      "publisher": "Fastmarkets",
+      "title": "American copper project updates tackle supply chain, AI demands",
+      "date": "2026-12-10",
+      "accessed": "2026-12-13",
+      "url": "https://www.fastmarkets.com/insights/american-copper-project-updates-tackle-supply-chain-ai-demands/",
+      "evidence": [
+        "Hudbay Minerals said it broke ground on December 8 at Copper World in Arizona,",
+        "a joint venture (JV) with Mitsubishi (30%)",
+        "with an expectation of 102,000 tonnes per year of copper during the first 10 years",
+        "First production remains targeted for the second half of 2029,"
+      ]
+    },
+    {
+      "id": "icis-malaysia-epr",
+      "publisher": "ICIS",
+      "title": "Malaysia launches EPR framework for packaging waste",
+      "date": "2026-12-11",
+      "accessed": "2026-12-13",
+      "url": "https://www.icis.com/explore/resources/news/2026/12/11/11245376/malaysia-launches-epr-framework-for-packaging-waste",
+      "evidence": [
+        "Malaysia has launched its Extended Producer Responsibility (EPR) Policy Framework for Packaging Waste",
+        "Implementation will start on a voluntary basis in 2026 before becoming mandatory in 2030",
+        "Companies that place 5 tonnes/year or more of plastic, paper, metal or beverage carton packaging",
+        "For glass, the threshold is 10 tonnes/year, with a recovery rate target of 20%"
+      ]
+    }
+  ],
+  "caption": "12월 10일~11일(현지) 국내외 보도 기준 원재료 뉴스 3건.\n\n1) 포스코·현대제철, 내년 3~4월 후판 설비 보수 — 포스코 3월 광양·포항 후판공장 보수(광양 연산 280만 톤, 중수리 7일), 현대제철 3월 말~4월 당진 후판 라인 순차 가동 중단 (스틸데일리)\n2) Hudbay Minerals, 美 애리조나 Copper World 12월 8일 착공 — Mitsubishi 30% 합작, 첫 생산 2029년 하반기 목표, 첫 10년 연 102,000톤 구리 생산 예상 (Fastmarkets)\n3) 말레이시아, 포장 폐기물 EPR 정책 체계 출범 — 2026년 자율 시행 후 2030년 의무화, 플라스틱 등 포장재 연 5톤 이상 기업 대상 (ICIS)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": [
+    "#원자재",
+    "#후판",
+    "#구리",
+    "#플라스틱",
+    "#EPR"
+  ]
+}
