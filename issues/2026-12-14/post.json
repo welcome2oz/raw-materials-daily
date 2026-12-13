@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-14-brief",
+  "date": "2026-12-14",
+  "issue": 72,
+  "category": "brief",
+  "topic": "tariff",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "영국 PET 세이프가드\n**플레이크는 제외**",
+      "sub": "12월 11일(현지) 외신 보도 기준\n오늘의 원재료 뉴스 1건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "resin",
+      "topic": "tariff",
+      "src": "icis-pet-flakes-uk-safeguard",
+      "headline": "영국 PET 세이프가드\n**플레이크는 제외**",
+      "toc": "영국 PET 세이프가드, PET 플레이크는 조사·제안 관세 대상 아님",
+      "orig": "PET flakes not subject to scope of proposed UK safeguard measures",
+      "why": "영국향 PET 품목별 관세 대상 재확인",
+      "key": {
+        "value": "10일",
+        "label": "PET 플레이크 제외 재확인 업데이트"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "영국 · PET 세이프가드 조사",
+          "items": [
+            {
+              "k": "STATUS",
+              "v": "PET 플레이크, 조사·잠정 조치 범위 밖",
+              "tone": "ok"
+            },
+            {
+              "k": "12/9",
+              "v": "英 기업통상부, ICIS 앞 서한으로 확인",
+              "sub": "Department of Business, Innovation, Science and Trade"
+            },
+            {
+              "k": "12/10",
+              "v": "업데이트서 제안 관세 비대상 재확인",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "coverage": []
+    },
+    {
+      "type": "closing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "icis-pet-flakes-uk-safeguard",
+      "publisher": "ICIS",
+      "title": "PET flakes not subject to scope of proposed UK safeguard measures",
+      "date": "2026-12-11",
+      "accessed": "2026-12-14",
+      "url": "https://www.icis.com/explore/resources/news/2026/12/11/11245413/pet-flakes-not-subject-to-scope-of-proposed-uk-safeguard-measures",
+      "evidence": [
+        "has confirmed PET flakes are not included under the current safeguard investigation and proposed duties",
+        "are not subject to the scope of this investigation and any recommendation to apply provisional measures",
+        "the 10th December update appears to confirm flakes would not be subject to proposed duties.",
+        "In a letter to ICIS dated 9 December, the UK’s Department of Business, Innovation, Science and Trade confirmed"
+      ]
+    }
+  ],
+  "caption": "12월 11일(현지) 외신 보도 기준 원재료 뉴스 1건.\n\n1) 영국 PET 세이프가드, PET 플레이크는 조사·제안 관세 대상 아님 — 英 기업통상부 12월 9일 서한으로 확인, 12월 10일 업데이트서 재확인 (ICIS)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": [
+    "#원자재",
+    "#PET",
+    "#세이프가드",
+    "#영국",
+    "#플라스틱"
+  ]
+}
