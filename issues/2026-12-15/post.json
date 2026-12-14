@@ -1,0 +1,249 @@
+{
+  "id": "2026-12-15-brief",
+  "date": "2026-12-15",
+  "issue": 73,
+  "category": "brief",
+  "topic": "supply",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "동국제강 포항 CS공장\n**재가동 1월 10일로**",
+      "sub": "12월 14일(현지) 국내외 보도 기준\n오늘의 원재료 뉴스 3건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "steel",
+      "topic": "supply",
+      "src": "sd-dongkuk-cs-restart",
+      "headline": "동국제강 포항 CS공장\n**재가동 1월 10일로**",
+      "toc": "동국제강 포항 CS공장 화재 — 코일철근 생산재개 내년 1월 10일로 연기",
+      "orig": "동국제강, 포항 CS공장 내년 1월 10일 생산재개 예정",
+      "why": "1월 초 코일철근 조달 일정 재점검",
+      "key": {
+        "value": "1월 10일",
+        "label": "포항 CS공장 생산재개 예정일(잠정)"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "동국제강 포항제강소 CS공장 (코일철근)",
+          "items": [
+            {
+              "k": "PLAN",
+              "v": "11월 25일~12월 31일 약 5주 생산 전면 중단 계획"
+            },
+            {
+              "k": "FIRE",
+              "v": "12월 11일 화재 발생",
+              "tone": "alert"
+            },
+            {
+              "k": "RESTART",
+              "v": "생산재개 예정일 내년 1월 10일로 늦춰짐",
+              "sub": "잠정 일정 — 피해 조사·설비 복구 상황에 따라 변경 가능",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "동국제강은 화재 발생 경위와 피해 규모 등을 파악 중",
+          "src": "sd-dongkuk-cs-restart"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "스틸데일리",
+          "title": "동국제강, 포항 CS공장 내년 1월 10일 생산재개 예정",
+          "url": "https://www.steeldaily.co.kr/news/articleView.html?idxno=205174",
+          "date": "2026-12-14"
+        }
+      ],
+      "update_of": "2026-11-28-s1"
+    },
+    {
+      "type": "news",
+      "category": "nonferrous",
+      "topic": "maker",
+      "src": "inv-rio-copper-growth",
+      "headline": "리오틴토 자본 재배치\n**약 40% 구리 성장에**",
+      "toc": "리오틴토 연말 투자자 업데이트 — 확보 자본 약 40% 구리 성장 가속에",
+      "why": "리오틴토 2027년 구리 공급 물량 참고",
+      "key": {
+        "value": "40%",
+        "label": "확보 자본 중 구리 성장 가속 배분(약)"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "Rio Tinto · 연말 투자자 업데이트",
+          "items": [
+            {
+              "k": "COPPER",
+              "v": "확보 자본 약 40% 구리 성장 가속에",
+              "tone": "alert"
+            },
+            {
+              "k": "DEBT",
+              "v": "약 40% 순부채 축소에"
+            },
+            {
+              "k": "BORATES",
+              "v": "Borates 사업 지분 60% Freedom Borates에 매각 비구속 합의",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "890,000~980,000",
+              "unit": "톤",
+              "label": "2027년 구리 생산 가이던스",
+              "hi": true
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "coverage": [
+        {
+          "publisher": "MINING.COM",
+          "title": "Rio Tinto bets $4 billion on copper growth, in $12 billion shake-up - MINING.COM",
+          "url": "https://www.mining.com/rio-tinto-bets-4-billion-on-copper-growth-in-12-billion-shake-up",
+          "date": "2026-12-14"
+        },
+        {
+          "publisher": "Investing.com",
+          "title": "Rio Tinto unveils $12 billion capital release plan, targets faster copper grow By Investing.com",
+          "url": "https://www.investing.com/news/company-news/rio-tinto-unveils-12-billion-capital-release-plan-targets-faster-copper-grow-5084728",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "chemical",
+      "topic": "supply",
+      "src": "inv-saudi-output-opec",
+      "headline": "사우디 11월 원유 생산\n**하루 930만 배럴**",
+      "toc": "OPEC 보고서 — 사우디 11월 원유 생산 930만 bpd, 10월 1,056.3만 bpd서 감소",
+      "orig": "Saudi crude oil production drops in November, OPEC report says",
+      "why": "원유 기반 원료 수급 흐름 점검",
+      "key": {
+        "value": "9.30",
+        "label": "사우디 11월 원유 생산(백만 배럴/일)"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "9.30",
+              "unit": "백만 bpd",
+              "label": "사우디 11월 원유 생산",
+              "hi": true
+            },
+            {
+              "value": "10.563",
+              "unit": "백만 bpd",
+              "label": "사우디 10월 원유 생산"
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "OPEC 월간 보고서",
+          "items": [
+            {
+              "k": "2027",
+              "v": "석유 수요 하루 약 260만 배럴 증가 전망(이전 보고서와 동일)"
+            },
+            {
+              "k": "SURPLUS",
+              "v": "내년 세계 석유 시장 하루 250만 배럴 공급과잉 예상",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "후티 반군이 사우디 주요 석유 인프라를 공격해 운영이 일시 차질",
+          "src": "inv-saudi-output-opec"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Investing.com",
+          "title": "Saudi crude oil production drops in November, OPEC report says By Investing.com",
+          "url": "https://investing.com/news/commodities-news/saudi-crude-oil-production-drops-in-november-opec-report-says-5085435",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "type": "closing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sd-dongkuk-cs-restart",
+      "publisher": "스틸데일리",
+      "title": "동국제강, 포항 CS공장 내년 1월 10일 생산재개 예정",
+      "date": "2026-12-14",
+      "time": "09:12",
+      "accessed": "2026-12-15",
+      "url": "https://www.steeldaily.co.kr/news/articleView.html?idxno=205174",
+      "evidence": [
+        "지난 11일 화재가 발생한 동국제강 포항제강소 CS공장의 생산재개 예정일이 내년 1월 10일로 늦춰졌다.",
+        "당초 동국제강은 지난 11월 25일부터 오는 12월 31일까지 약 5주간 포항 CS공장의 코일철근 생산을 전면 중단할 계획이었다.",
+        "다만 생산재개 예정일은 잠정적인 일정으로, 향후 피해 조사 결과와 설비 복구 상황에 따라 변경될 수 있다.",
+        "현재 동국제강은 화재 발생 경위와 피해 규모 등을 파악 중이다."
+      ]
+    },
+    {
+      "id": "inv-rio-copper-growth",
+      "publisher": "Investing.com",
+      "title": "Rio Tinto unveils $12 billion capital release plan, targets faster copper grow",
+      "date": "2026-12-14",
+      "time": "04:50",
+      "accessed": "2026-12-15",
+      "url": "https://www.investing.com/news/company-news/rio-tinto-unveils-12-billion-capital-release-plan-targets-faster-copper-grow-5084728",
+      "evidence": [
+        "laid out its year-end investor update on Monday, announcing roughly $12 billion in capital release initiatives",
+        "approximately 40% to accelerate copper growth, roughly 40% to reduce net debt from ~$14 billion as of June 30, 2026,",
+        "Rio Tinto entered into a non-binding Heads of Agreement to sell a 60% interest in its Borates business to Freedom Borates,",
+        "For 2027 production guidance, the company projects copper output of 890,000 to 980,000 tonnes"
+      ]
+    },
+    {
+      "id": "inv-saudi-output-opec",
+      "publisher": "Investing.com",
+      "title": "Saudi crude oil production drops in November, OPEC report says",
+      "date": "2026-12-14",
+      "time": "09:03",
+      "accessed": "2026-12-15",
+      "url": "https://investing.com/news/commodities-news/saudi-crude-oil-production-drops-in-november-opec-report-says-5085435",
+      "evidence": [
+        "Saudi Arabia's crude oil output in November dipped compared to the prior month",
+        "it produced 9.30 million barrels per day of crude last month, versus to 10.563 million bpd in October",
+        "the Houthis have also attacked and briefly disrupted operations at key oil infrastructure in the kingdom",
+        "In 2027, oil demand is seen rising by around 2.6 million bpd, unchanged from OPEC's previous report.",
+        "predicted that the global oil market will see a surplus of 2.5 million barrels per day next year"
+      ]
+    }
+  ],
+  "caption": "12월 14일(현지) 국내외 보도 기준 원재료 뉴스 3건.\n\n1) 동국제강 포항 CS공장 12월 11일 화재 — 코일철근 생산재개 예정일 내년 1월 10일로 연기(당초 11월 25일~12월 31일 약 5주 중단 계획). 잠정 일정으로 피해 조사·복구에 따라 변경 가능 (스틸데일리)\n2) 리오틴토 연말 투자자 업데이트 — 자본 확보(capital release) 계획의 약 40%는 구리 성장 가속, 약 40%는 순부채 축소에. 2027년 구리 생산 가이던스 890,000~980,000톤 (Investing.com)\n3) OPEC 보고서, 사우디 11월 원유 생산 하루 930만 배럴(10월 1,056.3만 배럴). 내년 세계 석유 시장 하루 250만 배럴 공급과잉 예상 (Investing.com)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": [
+    "#원자재",
+    "#철근",
+    "#구리",
+    "#원유",
+    "#OPEC"
+  ]
+}
