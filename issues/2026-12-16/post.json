@@ -1,0 +1,266 @@
+{
+  "id": "2026-12-16-brief",
+  "date": "2026-12-16",
+  "issue": 74,
+  "category": "brief",
+  "topic": "tariff",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "日 열연 덤핑마진\n**일본제철 26.87%**",
+      "sub": "12월 15일(현지) 국내외 보도 기준\n오늘의 원재료 뉴스 3건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "steel",
+      "topic": "tariff",
+      "src": "snm-japan-hrc-dumping",
+      "headline": "日 열연 덤핑마진\n**일본제철 26.87%**",
+      "toc": "美 상무부, 일본산 열연 반덤핑 연례재심 예비판정 — 일본제철 26.87%",
+      "orig": "50% 관세가 끝이 아니다…日 열연 덤핑마진 급등에 韓 철강도 긴장",
+      "why": "대미 수출 판재류 무역구제 동향 점검",
+      "key": {
+        "value": "26.87%",
+        "label": "일본제철 열연 덤핑마진(예비판정)"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "26.87",
+              "unit": "%",
+              "label": "일본제철 열연강판 덤핑마진 (2024~2025년 연례재심 예비판정)",
+              "hi": true
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "미국 상무부 · 무역구제",
+          "items": [
+            {
+              "k": "JAPAN HRC",
+              "v": "일본산 열연 덤핑마진 두 배 가까이 높아져",
+              "sub": "11일(현지시간) 연례재심 예비판정",
+              "tone": "alert"
+            },
+            {
+              "k": "KOREA CORE",
+              "v": "한국산 내식성강판도 20% 웃도는 덤핑마진 산정",
+              "tone": "warn"
+            },
+            {
+              "k": "KOREA HRC",
+              "v": "한국산 열연강판 반덤핑 관세 인상 가능성 커져",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "50% 미국 철강 품목관세에 더해 반덤핑·상계관세 부담 커질 가능성",
+          "src": "snm-japan-hrc-dumping"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "철강금속신문",
+          "title": "50% 관세가 끝이 아니다…日 열연 덤핑마진 급등에 韓 철강도 긴장",
+          "url": "http://www.snmnews.com/news/articleView.html?idxno=578723",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "nonferrous",
+      "topic": "regulation",
+      "src": "reu-teck-qb-charges",
+      "headline": "칠레 당국, 테크 QB\n**안전 위반 11건 이상 기소**",
+      "toc": "칠레 광업규제기관, Teck 퀘브라다 블랑카 광미시설 안전 위반 기소",
+      "orig": "Exclusive-Chilean regulator charges Teck over safety breaches at Quebrada Blanca tailings facility",
+      "why": "칠레산 구리정광 공급 리스크 모니터링",
+      "key": {
+        "value": "11건",
+        "label": "Sernageomin의 Teck 기소 건수(최소)"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "Teck · Quebrada Blanca (칠레)",
+          "items": [
+            {
+              "k": "CHARGES",
+              "v": "Sernageomin, 최근 몇 달간 최소 11건 기소",
+              "tone": "alert"
+            },
+            {
+              "k": "INCIDENT",
+              "v": "2025년 3월 배관 분리로 광미가 작업자 3명 쪽으로 분사",
+              "sub": "회사 측: 부상자 없음"
+            },
+            {
+              "k": "PENALTY",
+              "v": "8월 4일·9월 1일자 결정 — 최종 처벌은 아직 없음",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "190,000",
+              "unit": "톤",
+              "label": "Quebrada Blanca 지난해 구리 생산",
+              "hi": true
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "Sernageomin은 절차별 진행 상황 요청에 답하지 않음",
+          "src": "reu-teck-qb-charges"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Reuters",
+          "title": "Exclusive-Chilean regulator charges Teck over safety breaches at Quebrada Blanca tailings facility",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivechilean-regulator-charges-teck-over-safety-breaches-at-quebrada-blanca-tailings-facility-5088019",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "resin",
+      "topic": "maker",
+      "src": "icis-mura-singapore-recycling",
+      "headline": "Mura 싱가포르 재활용\n**연 6만 톤 pre-FEED**",
+      "toc": "英 Mura Technology, 싱가포르 주롱섬 화학적 재활용 공장 pre-FEED 착수",
+      "orig": "UK's Mura Technology starts pre-FEED for Singapore advanced recycling plant",
+      "why": "아시아 재생 원료 공급처 후보 참고",
+      "key": {
+        "value": "60,000톤",
+        "label": "연간 폐플라스틱 처리 계획(이상)"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "60,000",
+              "unit": "톤/년",
+              "label": "폐플라스틱 처리 계획 (이상)",
+              "hi": true
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "Mura Technology · 싱가포르 주롱섬 SECC",
+          "items": [
+            {
+              "k": "PRE-FEED",
+              "v": "미국 KBR에 pre-FEED 계약 발주 (12월 14일 발표)",
+              "tone": "ok"
+            },
+            {
+              "k": "FEEDSTOCK",
+              "v": "싱가포르 내 공공·일반 폐기물 수거업체 등에서 조달"
+            },
+            {
+              "k": "FID",
+              "v": "FID·건설·가동 일정 미공개",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "KBR은 Mura의 글로벌 라이선스·엔지니어링 파트너이자 투자자",
+          "src": "icis-mura-singapore-recycling"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "ICIS",
+          "title": "UK's Mura Technology starts pre-FEED for Singapore advanced recycling plant",
+          "url": "https://www.icis.com/explore/resources/news/2026/12/15/11245726/uks-mura-technology-starts-pre-feed-for-singapore-advanced-recycling-plant",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "type": "closing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "snm-japan-hrc-dumping",
+      "publisher": "철강금속신문",
+      "title": "50% 관세가 끝이 아니다…日 열연 덤핑마진 급등에 韓 철강도 긴장",
+      "date": "2026-12-15",
+      "time": "05:00",
+      "accessed": "2026-12-16",
+      "url": "http://www.snmnews.com/news/articleView.html?idxno=578723",
+      "evidence": [
+        "50%에 달하는 미국 철강 품목관세에 더해 반덤핑·상계관세 부담마저 커질 가능성이 제기된다.",
+        "최근 일본산 열연강판 반덤핑 연례재심에서 덤핑마진이 두 배 가까이 높아진 가운데 한국산 내식성강판에도 20%를 웃도는 덤핑마진이 산정됐다.",
+        "한국산 열연강판 역시 반덤핑 관세 인상 가능성이 커진 상황으로, 한미 철강관세 협상과 별개로 개별 품목에 대한 미국 무역구제에도 경계감을 높일 필요가 있다.",
+        "미국 상무부는 지난 11일 현지시간 일본산 열연강판에 대한 2024~2025년 반덤핑 연례재심 예비판정에서 일본제철에 26.87%에 달하는 덤핑마진을"
+      ]
+    },
+    {
+      "id": "reu-teck-qb-charges",
+      "publisher": "Reuters",
+      "via": "Investing.com",
+      "title": "Exclusive-Chilean regulator charges Teck over safety breaches at Quebrada Blanca tailings facility",
+      "date": "2026-12-15",
+      "time": "12:34",
+      "accessed": "2026-12-16",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivechilean-regulator-charges-teck-over-safety-breaches-at-quebrada-blanca-tailings-facility-5088019",
+      "evidence": [
+        "Chilean mining regulator Sernageomin levied at least 11 charges against Teck in recent months over the incidents",
+        "Quebrada Blanca produced 190,000 metric tons of copper last year",
+        "The regulator highlighted a March 2025 incident in which a pipe came apart, spraying tailings toward three workers",
+        "The company said no workers were injured.",
+        "The resolutions, dated August 4 and September 1, do not impose final penalties",
+        "Sernageomin did not provide a status update on each proceeding as requested."
+      ]
+    },
+    {
+      "id": "icis-mura-singapore-recycling",
+      "publisher": "ICIS",
+      "title": "UK's Mura Technology starts pre-FEED for Singapore advanced recycling plant",
+      "date": "2026-12-15",
+      "accessed": "2026-12-16",
+      "url": "https://www.icis.com/explore/resources/news/2026/12/15/11245726/uks-mura-technology-starts-pre-feed-for-singapore-advanced-recycling-plant",
+      "evidence": [
+        "The company awarded the pre-FEED contract to US engineering firm KBR, Mura said in a statement on 14 December.",
+        "KBR is Mura’s global licensing partner and preferred engineering partner.",
+        "It is also an investor in the company.",
+        "The facility will be located in the Singapore Essential Chemicals Complex (SECC) on Jurong Island.",
+        "Mura plans to process more than 60,000 tonnes of plastic waste annually at the facility.",
+        "It expects feedstock to include plastic waste sourced within Singapore, including from public and general waste collectors.",
+        "Mura has not disclosed timelines for an FID or the construction and start-up of the Singapore plant.",
+        "When Mura first announced the project in August 2025, it said the plant could be expanded beyond its initial capacity."
+      ]
+    }
+  ],
+  "caption": "12월 15일(현지) 국내외 보도 기준 원재료 뉴스 3건.\n\n1) 미국 상무부, 11일(현지시간) 일본산 열연강판 2024~2025년 반덤핑 연례재심 예비판정 — 일본제철 덤핑마진 26.87%. 한국산 내식성강판에도 20%를 웃도는 덤핑마진 산정, 한국산 열연강판 반덤핑 관세 인상 가능성도 커져 (철강금속신문)\n2) 칠레 광업규제기관 Sernageomin, Teck 퀘브라다 블랑카 광미시설 안전 위반으로 최근 몇 달간 최소 11건 기소. 최종 처벌은 아직 없음. 퀘브라다 블랑카 지난해 구리 생산 190,000톤 (Reuters)\n3) 英 Mura Technology, 싱가포르 주롱섬 SECC 화학적 재활용 공장 pre-FEED를 KBR에 발주 — 연 60,000톤 이상 폐플라스틱 처리 계획, FID·가동 일정은 미공개 (ICIS)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": [
+    "#원자재",
+    "#열연강판",
+    "#반덤핑",
+    "#구리",
+    "#재활용플라스틱"
+  ]
+}
