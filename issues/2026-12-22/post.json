@@ -1,0 +1,199 @@
+{
+  "id": "2026-12-22-brief",
+  "date": "2026-12-22",
+  "issue": 80,
+  "category": "brief",
+  "topic": "supply",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "칠레 Los Bronces\n**구리광산 10일 정지**",
+      "sub": "12월 21일(현지) 국내외 보도 기준\n오늘의 원재료 뉴스 2건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "nonferrous",
+      "topic": "supply",
+      "src": "inv-los-bronces-10day-halt-ng",
+      "update_of": "2026-12-20-s1",
+      "headline": "칠레 Los Bronces\n**구리광산 10일 정지**",
+      "toc": "Anglo American, 칠레 Los Bronces 구리광산 10일 가동정지 — 배출은 중단",
+      "orig": "Anglo American suspends Chile copper mine for 10 days over river contamination",
+      "why": "칠레산 구리 공급·납기 영향 점검",
+      "key": {
+        "value": "10일",
+        "label": "칠레 환경당국이 명령한 가동정지 기간"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "Los Bronces · Anglo American · 칠레",
+          "items": [
+            {
+              "k": "STATUS",
+              "v": "칠레 환경당국(SMA) 명령으로 10일간 가동정지",
+              "src": "inv-los-bronces-10day-halt-ng",
+              "tone": "alert"
+            },
+            {
+              "k": "NEXT",
+              "v": "회사, 생산·비용에 미칠 영향 평가 예정",
+              "src": "inv-los-bronces-10day-halt-ng"
+            },
+            {
+              "k": "GOVERNMENT",
+              "v": "칠레 대통령, 대응 조치 9건 발표",
+              "sub": "Anglo American 최고경영진의 칠레 방문·설명 요구 포함",
+              "src": "reu-los-bronces-discharge-halt",
+              "tone": "warn"
+            }
+          ],
+          "src": [
+            "inv-los-bronces-10day-halt-ng",
+            "reu-los-bronces-discharge-halt"
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "164,600",
+              "unit": "t",
+              "label": "Los Bronces 2025년 구리 생산량",
+              "hi": true
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "회사, San Francisco 하구로의 배출 완전 중단 발표",
+          "src": "reu-los-bronces-discharge-halt"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Reuters",
+          "title": "Anglo American halts discharges from Los Bronces mine into Chile’s San Francisco estuary",
+          "url": "https://www.investing.com/news/stock-market-news/anglo-american-halts-discharges-from-los-bronces-mine-into-chiles-san-francisco-estuary-5098599",
+          "date": "2026-12-21"
+        },
+        {
+          "publisher": "Investing.com",
+          "title": "Anglo American suspends Chile copper mine for 10 days over river contamination",
+          "url": "https://ng.investing.com/news/stock-market-news/anglo-american-suspends-chile-copper-mine-for-10-days-over-river-contamination-2870670",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "steel",
+      "topic": "tariff",
+      "src": "snm-japan-hrc-crc-provisional",
+      "headline": "日, 한국산 열연·냉연\n**내년 2월 잠정관세 가능**",
+      "toc": "일본, 한국산 열연·냉연 잠정 반덤핑관세 이르면 내년 2월 — 예상 일정 제시",
+      "orig": "日, 韓 열연·냉연 잠정관세 이르면 내년 2월…대체 소재 확보 권고",
+      "why": "대일 열연·냉연 거래 조건·일정 점검",
+      "key": {
+        "value": "내년 2월",
+        "label": "잠정 반덤핑관세 부과 가능 시점 (이르면)"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "한국산 열연·냉연강판 · 일본",
+          "items": [
+            {
+              "k": "PROVISIONAL",
+              "v": "이르면 내년 2월 잠정 반덤핑관세 부과 가능",
+              "tone": "alert"
+            },
+            {
+              "k": "FINAL",
+              "v": "내년 6월 이후 확정관세 가능성",
+              "tone": "warn"
+            },
+            {
+              "k": "ADVICE",
+              "v": "일본 정부, 자국 철강 수요기업에 대체 소재 확보 권고"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "일본 정부가 제시한 예상 일정으로, 부과가 확정된 것은 아님",
+          "src": "snm-japan-hrc-crc-provisional"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "철강금속신문",
+          "title": "日, 韓 열연·냉연 잠정관세 이르면 내년 2월…대체 소재 확보 권고",
+          "url": "http://www.snmnews.com/news/articleView.html?idxno=578963",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "type": "closing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "inv-los-bronces-10day-halt-ng",
+      "publisher": "Investing.com",
+      "title": "Anglo American suspends Chile copper mine for 10 days over river contamination",
+      "date": "2026-12-21",
+      "accessed": "2026-12-22",
+      "url": "https://ng.investing.com/news/stock-market-news/anglo-american-suspends-chile-copper-mine-for-10-days-over-river-contamination-2870670",
+      "evidence": [
+        "has suspended operations at its Los Bronces copper mine in Chile for 10 days",
+        "Chile's environmental regulator, the SMA, ordered the 10-day halt",
+        "It produced 164,600 metric tons of copper in 2025.",
+        "Anglo said it will assess the effect of the shutdown on production and costs."
+      ]
+    },
+    {
+      "id": "reu-los-bronces-discharge-halt",
+      "publisher": "Reuters",
+      "via": "Investing.com",
+      "title": "Anglo American halts discharges from Los Bronces mine into Chile’s San Francisco estuary",
+      "date": "2026-12-21",
+      "accessed": "2026-12-22",
+      "url": "https://www.investing.com/news/stock-market-news/anglo-american-halts-discharges-from-los-bronces-mine-into-chiles-san-francisco-estuary-5098599",
+      "evidence": [
+        "Chile’s environmental regulator on Saturday suspended Los Bronces for 10 days",
+        "as of 11:51 p.m. last night, Los Bronces completely halted discharges into the San Francisco estuary.",
+        "President Jose Antonio Kast announced nine measures on Monday",
+        "a demand that Anglo American’s top executives travel to Chile to explain the incident"
+      ]
+    },
+    {
+      "id": "snm-japan-hrc-crc-provisional",
+      "publisher": "철강금속신문",
+      "title": "日, 韓 열연·냉연 잠정관세 이르면 내년 2월…대체 소재 확보 권고",
+      "date": "2026-12-21",
+      "time": "06:00 KST",
+      "accessed": "2026-12-22",
+      "url": "http://www.snmnews.com/news/articleView.html?idxno=578963",
+      "evidence": [
+        "일본 정부가 한국산 열연강판과 냉연강판에 이르면 내년 2월 잠정 반덤핑관세를 부과할 수 있다는 예상 일정을 제시했다.",
+        "자국 철강 수요기업에 관세 부과에 따른 구매가격 상승 가능성을 알리는 한편",
+        "내년 6월 이후 확정관세 가능성…구매가격·납기 사전 점검 주문",
+        "日, 韓 열연·냉연 잠정관세 이르면 내년 2월…대체 소재 확보 권고"
+      ]
+    }
+  ],
+  "caption": "12월 21일(현지) 국내외 보도 기준 원재료 뉴스 2건.\n\n1) [후속] Anglo American, 칠레 환경당국(SMA) 명령으로 Los Bronces 구리광산 10일간 가동정지. 회사는 San Francisco 하구로의 배출을 완전히 중단했다고 발표, 칠레 대통령은 대응 조치 9건 발표. Los Bronces 2025년 구리 생산 164,600톤 (Investing.com·Reuters)\n2) 일본 정부, 한국산 열연·냉연강판에 이르면 내년 2월 잠정 반덤핑관세를 부과할 수 있다는 예상 일정 제시 — 확정관세는 내년 6월 이후 가능성. 자국 철강 수요기업에는 대체 소재 확보 권고 (철강금속신문)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": [
+    "원자재",
+    "구리",
+    "철강",
+    "반덤핑",
+    "원재료구매"
+  ]
+}
