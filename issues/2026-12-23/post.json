@@ -1,0 +1,250 @@
+{
+  "id": "2026-12-23-brief",
+  "date": "2026-12-23",
+  "issue": 81,
+  "category": "brief",
+  "topic": "tariff",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "미국, 수입 무연탄에\n**100% 관세**",
+      "sub": "12월 21일~22일(현지) 외신 보도 기준\n오늘의 원재료 뉴스 3건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "steel",
+      "topic": "tariff",
+      "src": "inv-anthracite-tariff-2",
+      "headline": "미국, 수입 무연탄에\n**100% 관세 부과**",
+      "toc": "미국, 전기로 제강용 탄소재인 무연탄 수입에 100% 관세 — 한국산은 최대 15%",
+      "orig": "Trump imposes 100% tariff on U.S. anthracite coal imports citing security risks",
+      "why": "전기로용 탄소재 조달처·원산지 점검",
+      "key": {
+        "value": "100%",
+        "label": "미국의 수입 무연탄 관세율"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "수입 무연탄 · 무역확장법 232조 · 미국",
+          "items": [
+            {
+              "k": "EFFECTIVE",
+              "v": "2027년 1월 11일 발효 예정",
+              "sub": "미 동부시간 0시 1분",
+              "tone": "alert"
+            },
+            {
+              "k": "USE",
+              "v": "전기로 제강의 탄소 첨가재·발포재·발열재"
+            },
+            {
+              "k": "REASON",
+              "v": "미국 정부, 안보 위험을 이유로 제시",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "15",
+              "unit": "%",
+              "label": "한국·일본·대만·EU 등 합산 관세율 상한",
+              "hi": true
+            },
+            {
+              "value": "10",
+              "unit": "%",
+              "label": "영국산 관세율"
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Investing.com",
+          "title": "Trump imposes 100% tariff on U.S. anthracite coal imports citing security risks",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trump-imposes-100-tariff-u-225656111.html",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "nonferrous",
+      "topic": "maker",
+      "src": "reu-stellantis-rio-mcewen",
+      "headline": "Rio Tinto, 아르헨티나\n**구리 개발사 지분 인수**",
+      "toc": "Rio Tinto, Stellantis의 McEwen Copper 지분 18.2% 전량 인수",
+      "why": "중장기 구리 공급원 변화 참고",
+      "key": {
+        "value": "18.2%",
+        "label": "Rio Tinto가 인수한 McEwen Copper 지분"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "McEwen Copper · 아르헨티나",
+          "items": [
+            {
+              "k": "BUYER",
+              "v": "Rio Tinto",
+              "sub": "Stellantis 보유 지분 전량 인수",
+              "tone": "ok"
+            },
+            {
+              "k": "PROJECT",
+              "v": "Los Azules 구리 프로젝트",
+              "sub": "McEwen Copper 보유"
+            },
+            {
+              "k": "SELLER",
+              "v": "Stellantis",
+              "sub": "2023년 2월 구리 확보 목적으로 첫 투자"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "18.2",
+              "unit": "%",
+              "label": "거래된 McEwen Copper 지분",
+              "hi": true
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Reuters",
+          "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto",
+          "url": "https://www.investing.com/news/stock-market-news/stellantis-raises-cash-with-228-million-sale-of-argentina-copper-stake-to-rio-tinto-5099839",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "chemical",
+      "topic": "supply",
+      "src": "reu-doe-dpa-refineries-2",
+      "headline": "미국, 정유공장 7곳\n**증산에 정부 자금**",
+      "toc": "미 에너지부, Delek·PBF 정유공장 7곳 연료 증산에 국방물자생산법 자금 지원",
+      "why": "미국산 석유제품 공급 변화 참고",
+      "key": {
+        "value": "증산 지원",
+        "label": "미국 정유공장 7곳 대상"
+      },
+      "viz": [
+        {
+          "type": "status",
+          "title": "정유공장 증산 지원 · 미국 에너지부",
+          "items": [
+            {
+              "k": "PROGRAM",
+              "v": "국방물자생산법(DPA) 자금",
+              "sub": "민간 자금도 함께 투입",
+              "tone": "ok"
+            },
+            {
+              "k": "PBF ENERGY",
+              "v": "Chalmette · Torrance · Paulsboro",
+              "sub": "루이지애나 · 캘리포니아 · 뉴저지"
+            },
+            {
+              "k": "DELEK",
+              "v": "Big Spring · El Dorado · Tyler · Krotz Springs",
+              "sub": "텍사스 · 아칸소 · 텍사스 · 루이지애나"
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Reuters",
+          "title": "Delek, PBF refineries get $26 million in US Defense Production Act funds to expand fuel output",
+          "url": "https://finance.yahoo.com/energy/articles/delek-pbf-refineries-26-million-230639912.html",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "type": "closing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "inv-anthracite-tariff-2",
+      "publisher": "Investing.com",
+      "via": "Yahoo Finance",
+      "title": "Trump imposes 100% tariff on U.S. anthracite coal imports citing security risks",
+      "date": "2026-12-21",
+      "time": "14:56 PST",
+      "accessed": "2026-12-23",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-imposes-100-tariff-u-225656111.html",
+      "evidence": [
+        "Trump imposes 100% tariff on U.S. anthracite coal imports citing security risks",
+        "imposing a 100% ad valorem tariff on U.S. imports of anthracite coal",
+        "The duties, issued under Section 232 of the Trade Expansion Act of 1962",
+        "scheduled to take effect at 12:01 a.m. Eastern Time on January 11, 2027",
+        "Imports from Japan, South Korea, Taiwan, Switzerland, Liechtenstein, and European Union member states",
+        "will face a combined tariff rate capped at 15%",
+        "shipments from the United Kingdom will be subject to a 10% duty",
+        "valued as a carbon additive, foaming agent, and heating element in electric arc furnace steelmaking"
+      ]
+    },
+    {
+      "id": "reu-stellantis-rio-mcewen",
+      "publisher": "Reuters",
+      "via": "Investing.com",
+      "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto",
+      "date": "2026-12-22",
+      "accessed": "2026-12-23",
+      "url": "https://www.investing.com/news/stock-market-news/stellantis-raises-cash-with-228-million-sale-of-argentina-copper-stake-to-rio-tinto-5099839",
+      "evidence": [
+        "Stellantis has sold its stake in an Argentine copper mining project to Rio Tinto for $228 million",
+        "Rio Tinto acquired Stellantis’ entire 18.2% stake in McEwen Copper, owner of the Los Azules project in Argentina,",
+        "Stellantis first invested $155 million in McEwen Copper in February 2023 and later that year increased its stake",
+        "The transaction, under former CEO Carlos Tavares, was part of the automaker’s efforts to secure supplies of copper"
+      ]
+    },
+    {
+      "id": "reu-doe-dpa-refineries-2",
+      "publisher": "Reuters",
+      "via": "Yahoo Finance",
+      "title": "Delek, PBF refineries get $26 million in US Defense Production Act funds to expand fuel output",
+      "date": "2026-12-21",
+      "time": "15:06 PST",
+      "accessed": "2026-12-23",
+      "url": "https://finance.yahoo.com/energy/articles/delek-pbf-refineries-26-million-230639912.html",
+      "evidence": [
+        "Delek, PBF refineries get $26 million in US Defense Production Act funds to expand fuel output",
+        "The US Department of Energy said on Monday that seven oil refineries from the East Coast to the Gulf Coast",
+        "to expand output as the Trump administration tries to combat high fuel prices.",
+        "The administration said the refineries will also benefit from $104 million in private-sector funding.",
+        "In October Trump determined that petroleum production, refining and related activities",
+        "$8.8 million for PBF Energy's Chalmette refinery in Louisiana",
+        "$5.94 million for Delek US Holdings' Big Spring refinery in Texas",
+        "$3.6 million for PBF Energy's Torrance refinery in California",
+        "$2.98 million for Delek's El Dorado refinery in Arkansas",
+        "$2.9 million for PBF Energy's refinery in Paulsboro, New Jersey",
+        "$1.28 million for Delek's Tyler refinery in Texas",
+        "$680,000 for Delek's Krotz Springs refinery in Louisiana"
+      ]
+    }
+  ],
+  "caption": "12월 21일~22일(현지) 외신 보도 기준 원재료 뉴스 3건.\n\n1) 미국, 무역확장법 232조로 수입 무연탄에 100% 관세 — 2027년 1월 11일 발효 예정. 한국·일본·대만·EU 등은 합산 관세율 최대 15%, 영국산은 10%. 무연탄은 전기로 제강의 탄소 첨가재 등으로 쓰임 (Investing.com)\n2) Rio Tinto, 아르헨티나 Los Azules 구리 프로젝트를 보유한 McEwen Copper의 Stellantis 지분 18.2% 전량 인수 (Reuters)\n3) 미국 에너지부, Delek·PBF Energy 정유공장 7곳의 연료 증산에 국방물자생산법 자금 지원 (Reuters)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": [
+    "원자재",
+    "철강",
+    "구리",
+    "관세",
+    "원재료구매"
+  ]
+}
