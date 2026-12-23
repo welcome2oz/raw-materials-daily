@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-24",
+ "issue": 82,
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg"
+ ],
+ "caption_file": "caption.txt",
+ "validated": true,
+ "errors": 0,
+ "warnings": [
+  "slide 2: timeline '환경당국, 10일 정지 명령' 날짜의 숫자 19 — 근거 문장(evidence)에서 찾을 수 없음 (계산값이면 calc: true)",
+  "slide 2: timeline '시정조치 기한' 날짜의 숫자 22 — 근거 문장(evidence)에서 찾을 수 없음 (계산값이면 calc: true)",
+  "slide 2: timeline '폐쇄 연장 발표' 날짜의 숫자 23 — 근거 문장(evidence)에서 찾을 수 없음 (계산값이면 calc: true)",
+  "slide 2: 단독 보도(함께 보도한 허용 매체 1곳) — RUNBOOK 3단계 '유용한 단독 보도' 기준(새 사실 유형)을 run_log 에 남길 것",
+  "slide 3: 단독 보도(함께 보도한 허용 매체 1곳) — RUNBOOK 3단계 '유용한 단독 보도' 기준(새 사실 유형)을 run_log 에 남길 것",
+  "slide 4: 단독 보도(함께 보도한 허용 매체 1곳) — RUNBOOK 3단계 '유용한 단독 보도' 기준(새 사실 유형)을 run_log 에 남길 것"
+ ],
+ "handoff_at": "2026-12-24T05:06:56+09:00",
+ "handoff": "routine",
+ "publish_at_kst": "07:00"
+}
