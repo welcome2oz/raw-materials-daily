@@ -1,0 +1,255 @@
+{
+  "id": "2026-12-25-brief",
+  "date": "2026-12-25",
+  "issue": 83,
+  "category": "brief",
+  "topic": "supply",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "한국철강 창원공장\n**내년 2월 대보수**",
+      "sub": "12월 24일(현지) 국내외 보도 기준\n오늘의 원재료 뉴스 3건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "steel",
+      "topic": "supply",
+      "src": "sd-kisco-changwon-maintenance",
+      "headline": "한국철강 창원공장\n**내년 2월 설비 대보수**",
+      "toc": "한국철강 창원공장, 내년 2월 8일부터 제강·압연 설비 대보수",
+      "orig": "한국철강 창원공장 내년 2월 제강·압연 설비 대보수",
+      "why": "2~3월 철근 납기와 재고 미리 점검",
+      "key": {
+        "value": "30일",
+        "label": "제강 설비 보수 기간"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "30",
+              "unit": "일",
+              "label": "제강 설비 보수 (2월 8일부터)",
+              "hi": true
+            },
+            {
+              "value": "20",
+              "unit": "일",
+              "label": "압연 설비 가동 중단 (2월 8일부터)"
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "한국철강 창원공장",
+          "items": [
+            {
+              "k": "CAPACITY",
+              "v": "연간 철근 생산능력 120만 톤"
+            },
+            {
+              "k": "OUTPUT",
+              "v": "내년 2월 철근 생산량 큰 폭 감소 전망",
+              "sub": "제강·압연 설비의 장기간 가동 중단 영향",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "스틸데일리",
+          "title": "한국철강 창원공장 내년 2월 제강·압연 설비 대보수",
+          "url": "https://www.steeldaily.co.kr/news/articleView.html?idxno=205449",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "nonferrous",
+      "topic": "supply",
+      "src": "snm-cathode-import-scrap",
+      "headline": "11월 전기동 수출\n**전월보다 5.2% 감소**",
+      "toc": "11월 전기동 수출 5.2% 감소·수입 증가, 내년 1월 비철 스크랩 관리 강화",
+      "orig": "[수출입] 전기동 수입 증가 속 동스크랩 국내 유통 관리 강화…국내 원료 확보 중요성 부각",
+      "why": "동스크랩 조달처와 수출입 절차 변화 점검",
+      "key": {
+        "value": "-5.2%",
+        "label": "11월 전기동 수출 전월 대비"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "-5.2",
+              "unit": "%",
+              "label": "11월 전기동 수출 전월 대비 (1만8,198톤)",
+              "hi": true
+            },
+            {
+              "value": "2만5,406",
+              "unit": "톤",
+              "label": "11월 전기동 수입 (전월보다 증가)"
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "함께 볼 변화",
+          "items": [
+            {
+              "k": "U.S.",
+              "v": "미국향 전기동 수출 중단",
+              "sub": "미국 내 재고 축적 영향",
+              "tone": "warn"
+            },
+            {
+              "k": "SCRAP",
+              "v": "비철 스크랩 수출입 관리 강화",
+              "sub": "2027년 1월부터",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "철강금속신문",
+          "title": "[수출입] 전기동 수입 증가 속 동스크랩 국내 유통 관리 강화…국내 원료 확보 중요성 부각",
+          "url": "http://www.snmnews.com/news/articleView.html?idxno=579164",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "chemical",
+      "topic": "regulation",
+      "src": "reu-epa-biofuel-sre-reallocation",
+      "headline": "美 상원의원 10명\n**바이오연료 재배분 촉구**",
+      "toc": "美 상원의원 10명, 정유사 면제분 바이오연료 크레딧 재배분 규칙 확정 촉구",
+      "orig": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
+      "why": "미국 정유사의 연료 규제 부담 변화 확인",
+      "key": {
+        "value": "770 million",
+        "label": "재배분 대상 바이오연료 크레딧"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "770",
+              "unit": "million",
+              "label": "재배분을 요구한 바이오연료 크레딧 (2025년 소형 정유사 면제분)",
+              "hi": true
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "미국 환경보호청(EPA) 규칙",
+          "items": [
+            {
+              "k": "REQUEST",
+              "v": "연내 규칙 확정 요구",
+              "sub": "12월 22일자 서한"
+            },
+            {
+              "k": "PROPOSAL",
+              "v": "면제 물량 전량 재배분",
+              "sub": "EPA의 8월 제안"
+            },
+            {
+              "k": "DECISION",
+              "v": "결정 시한 미정",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Reuters",
+          "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
+          "url": "https://www.investing.com/news/commodities-news/us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers-5103979",
+          "date": "2026-12-24"
+        }
+      ],
+      "facts": [
+        {
+          "t": "재배분하면 2026년분 이행 기한(2027년 3월 31일)을 늦춰야 할 수 있음"
+        }
+      ]
+    },
+    {
+      "type": "closing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sd-kisco-changwon-maintenance",
+      "publisher": "스틸데일리",
+      "title": "한국철강 창원공장 내년 2월 제강·압연 설비 대보수",
+      "date": "2026-12-24",
+      "time": "05:00 KST",
+      "accessed": "2026-12-25",
+      "url": "https://www.steeldaily.co.kr/news/articleView.html?idxno=205449",
+      "evidence": [
+        "한국철강이 내년 2월 초 창원공장 대보수에 돌입한다.",
+        "한국철강은 내년 2월 8일부터 30일간 제강 설비의 보수를 진행할 예정이다.",
+        "압연 설비는 2월 8일부터 20일간 가동을 중단하고 보수에 들어간다.",
+        "한국철강 창원공장의 연간 철근 생산능력은 120만 톤이다.",
+        "제강과 압연 설비의 장기간 가동 중단으로 내년 2월 철근 생산량은 큰 폭으로 줄어들 전망이다."
+      ]
+    },
+    {
+      "id": "snm-cathode-import-scrap",
+      "publisher": "철강금속신문",
+      "title": "[수출입] 전기동 수입 증가 속 동스크랩 국내 유통 관리 강화…국내 원료 확보 중요성 부각",
+      "date": "2026-12-24",
+      "time": "08:31 KST",
+      "accessed": "2026-12-25",
+      "url": "http://www.snmnews.com/news/articleView.html?idxno=579164",
+      "evidence": [
+        "[수출입] 전기동 수입 증가 속 동스크랩 국내 유통 관리 강화",
+        "11월 전기동 수출은 1만8,198톤으로 전월 대비 5.2% 감소했으나",
+        "수입은 2만5,406톤으로 전월 대비",
+        "미국 내 재고 축적에 미국향 전기동 수출 중단",
+        "2027년 1월부터 비철 스크랩 수출입 관리 강화"
+      ]
+    },
+    {
+      "id": "reu-epa-biofuel-sre-reallocation",
+      "publisher": "Reuters",
+      "via": "Investing.com",
+      "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
+      "date": "2026-12-24",
+      "time": "12:02",
+      "accessed": "2026-12-25",
+      "url": "https://www.investing.com/news/commodities-news/us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers-5103979",
+      "evidence": [
+        "Ten US senators are urging Environmental Protection Agency Administrator Lee Zeldin to finalize a rule",
+        "to finalize a rule reallocating 770 million additional biofuel credits",
+        "tied to small refinery exemptions granted for 2025 before the end of the year",
+        "In a December 22 letter",
+        "urged the EPA to honor its August proposal to fully reallocate the exempted volumes",
+        "The EPA has not set a deadline for its decision on the rule",
+        "reallocating the credits could require extending the March 31, 2027, compliance deadline for 2026."
+      ]
+    }
+  ],
+  "caption": "12월 24일(현지) 국내외 보도 기준 원재료 뉴스 3건.\n\n1) 한국철강 창원공장, 내년 2월 8일부터 대보수 — 제강 설비 30일간 보수, 압연 설비 20일간 가동 중단. 연간 철근 생산능력은 120만 톤 (스틸데일리)\n2) 11월 전기동 수출 1만8,198톤, 전월 대비 5.2% 감소. 수입은 2만5,406톤으로 증가 — 2027년 1월부터 비철 스크랩 수출입 관리도 강화 (철강금속신문)\n3) 미국 상원의원 10명, 환경보호청(EPA)에 2025년 소형 정유사 면제분 바이오연료 크레딧 770 million개를 재배분하는 규칙의 연내 확정 촉구. EPA는 결정 시한을 정하지 않음 (Reuters, Investing.com 전재)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": [
+    "원자재",
+    "철근",
+    "구리",
+    "정유",
+    "원재료구매"
+  ]
+}
