@@ -1,0 +1,261 @@
+{
+  "id": "2026-12-27-brief",
+  "date": "2026-12-27",
+  "issue": 85,
+  "category": "brief",
+  "topic": "supply",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TODAY'S RAW MATERIALS NEWS",
+      "title": "포스코 최고급 HGO\n**양산 개발 완료**",
+      "sub": "12월 21일~25일(현지) 국내외 보도·기관 발표 기준\n오늘의 원재료 뉴스 3건",
+      "toc": true
+    },
+    {
+      "type": "news",
+      "category": "steel",
+      "topic": "maker",
+      "src": "snm-posco-hgo",
+      "headline": "포스코 최고급 HGO\n**양산 개발 완료**",
+      "toc": "포스코, 변압기용 최고급 방향성 전기강판 HGO 양산 개발 완료",
+      "orig": "[단독] 포스코, 최고급 방향성 전기강판 'HGO' 양산 개발 완료…변압기 '슈퍼사이클' 올라탄다",
+      "why": "변압기용 전기강판 국내 조달 선택지 점검",
+      "key": {
+        "value": "1만5천 톤",
+        "label": "고효율 전기강판 신제품 공급량"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "1만5천",
+              "unit": "톤",
+              "label": "국내외 주요 변압기 제조사에 공급한 고효율 전기강판 신제품",
+              "hi": true
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "방향성 전기강판 · 포스코",
+          "items": [
+            {
+              "k": "STATUS",
+              "v": "최고급 HGO 제품군 양산 개발 완료",
+              "sub": "고자속밀도 방향성 전기강판, 철손이 낮은 제품",
+              "tone": "ok"
+            },
+            {
+              "k": "NEXT",
+              "v": "2027년 저소음·저철손 GO 신제품 개발·공급 계획",
+              "sub": "유럽·미국 등 변압기 시장 대응"
+            },
+            {
+              "k": "REGULATION",
+              "v": "미국, 2029년 4월부터 배전용 변압기 효율 기준 강화 방침",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "t": "지난 1월 포항제철소에 전력용전기강판 전담팀 신설"
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "철강금속신문",
+          "title": "[단독] 포스코, 최고급 방향성 전기강판 'HGO' 양산 개발 완료…변압기 '슈퍼사이클' 올라탄다",
+          "url": "http://www.snmnews.com/news/articleView.html?idxno=579162",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "nonferrous",
+      "topic": "tariff",
+      "src": "fr-brazil-brass-rod-ad",
+      "headline": "美, 브라질산 황동봉\n**덤핑마진 22.06%**",
+      "toc": "미국 상무부, 브라질산 황동봉 반덤핑 연례재심 최종 결과",
+      "orig": "Brass Rod From Brazil: Final Results of Antidumping Duty Administrative Review; 2023-2025",
+      "why": "미국향 황동 부품의 황동봉 원산지 확인",
+      "key": {
+        "value": "22.06%",
+        "label": "Termomecanica 가중평균 덤핑마진"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "22.06",
+              "unit": "%",
+              "label": "Termomecanica São Paulo 가중평균 덤핑마진",
+              "hi": true
+            },
+            {
+              "value": "22.78",
+              "unit": "%",
+              "label": "그 밖의 업체 비율 (원심 조사에서 정한 값)"
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "브라질산 황동봉 · 미국 상무부",
+          "items": [
+            {
+              "k": "RESULT",
+              "v": "정상가치(NV)보다 낮게 판매한 것으로 최종 판단",
+              "tone": "alert"
+            },
+            {
+              "k": "PERIOD",
+              "v": "2023년 12월 1일~2025년 5월 31일",
+              "sub": "재심 대상 기간"
+            },
+            {
+              "k": "EFFECTIVE",
+              "v": "2026년 12월 21일 적용",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Federal Register",
+          "title": "Brass Rod From Brazil: Final Results of Antidumping Duty Administrative Review; 2023-2025",
+          "url": "https://www.federalregister.gov/d/2026-25920",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "category": "chemical",
+      "topic": "maker",
+      "src": "icis-nnpc-indorama-methanol",
+      "headline": "나이지리아 메탄올\n**연 175만 톤 추진**",
+      "toc": "NNPC·Indorama, 나이지리아 메탄올 공장 공동 건설 추진",
+      "why": "최종 계약·인허가 전 단계, 진행 여부 확인",
+      "key": {
+        "value": "1.75 Mt/년",
+        "label": "계획 중인 메탄올 생산능력"
+      },
+      "viz": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "1.75",
+              "unit": "million 톤/년",
+              "label": "계획 메탄올 생산능력",
+              "hi": true
+            },
+            {
+              "value": "170",
+              "unit": "million 표준 ft³/일",
+              "label": "설계상 천연가스 사용량 (약)"
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "title": "Meliora Methanol Project · 나이지리아",
+          "items": [
+            {
+              "k": "SIGNED",
+              "v": "12월 18일 주요 조건·기본 협약 체결",
+              "sub": "국영 에너지기업 NNPC와 Indorama Universal"
+            },
+            {
+              "k": "PENDING",
+              "v": "최종 계약 체결과 규제 승인이 남음",
+              "tone": "warn"
+            },
+            {
+              "k": "SITE",
+              "v": "리버스주 Eleme의 Indorama 산업단지"
+            }
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "ICIS",
+          "title": "NNPC, Indorama to build $1.65-billion methanol plant in Nigeria",
+          "url": "https://www.icis.com/explore/resources/news/2026/12/25/11247178/nnpc-indorama-to-build-1-65-billion-methanol-plant-in-nigeria",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "type": "closing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "snm-posco-hgo",
+      "publisher": "철강금속신문",
+      "title": "[단독] 포스코, 최고급 방향성 전기강판 'HGO' 양산 개발 완료…변압기 '슈퍼사이클' 올라탄다",
+      "date": "2026-12-24",
+      "time": "05:00 KST",
+      "accessed": "2026-12-27",
+      "url": "http://www.snmnews.com/news/articleView.html?idxno=579162",
+      "evidence": [
+        "포스코에 따르면 회사는 최고급 HGO(High permeability Grain-Oriented, 고자속밀도 방향성 전기강판) 제품군의 양산 개발을 마치고",
+        "국내외 주요 변압기 제조사에 고효율 전기강판 신제품 1만5천 톤을 공급하는 성과를 거뒀다.",
+        "지난 1월 포항제철소 산하에 전력용전기강판프로젝트팀을 신설하고 최고급 방향성 전기강판 개발과 생산체계 구축을 추진해 왔다.",
+        "HGO는 고투자율 방향성 전기강판으로 우수한 자기적 특성과 낮은 철손을 갖춘 제품이다.",
+        "미국 에너지부는 2029년 4월부터 강화된 배전용 변압기 에너지 효율 기준을 적용할 방침이다.",
+        "2027년에는 유럽·미국 등 변압기 시장의 수요에 대응해 저소음·저철손 GO 신제품을 개발·공급할 계획"
+      ]
+    },
+    {
+      "id": "fr-brazil-brass-rod-ad",
+      "publisher": "Federal Register",
+      "title": "Brass Rod From Brazil: Final Results of Antidumping Duty Administrative Review; 2023-2025",
+      "date": "2026-12-21",
+      "accessed": "2026-12-22",
+      "url": "https://www.federalregister.gov/d/2026-25920",
+      "evidence": [
+        "made sales of subject merchandise at less than normal value (NV)",
+        "December 1, 2023, through May 31, 2025",
+        "Termomecanica São Paulo S.A.",
+        "22.06",
+        "22.78 percent, the all-others rate established in the less-than-fair-value investigation",
+        "Applicable December 21, 2026."
+      ]
+    },
+    {
+      "id": "icis-nnpc-indorama-methanol",
+      "publisher": "ICIS",
+      "title": "NNPC, Indorama to build $1.65-billion methanol plant in Nigeria",
+      "date": "2026-12-25",
+      "accessed": "2026-12-27",
+      "url": "https://www.icis.com/explore/resources/news/2026/12/25/11247178/nnpc-indorama-to-build-1-65-billion-methanol-plant-in-nigeria",
+      "evidence": [
+        "plan to jointly build a 1.75 million tonne/year methanol plant in the African country.",
+        "The proposed $1.65-billion Meliora Methanol Project in southern Nigeria",
+        "The two companies signed a Heads of Terms and Framework Agreement on 18 December on the project,",
+        "which will be built in Indorama's industrial complex in Eleme, Rivers State.",
+        "The project is designed to utilize about 170 million standard cubic feet of natural gas per day",
+        "The project is still subject to the execution of definitive agreements and regulatory approvals.",
+        "Nigeria’s state-owned energy firm NNPC Ltd and Singapore-registered holding firm Indorama Universal Pte Ltd plan to jointly"
+      ]
+    }
+  ],
+  "caption": "12월 21일~25일(현지) 국내외 보도·기관 발표 기준 원재료 뉴스 3건.\n\n1) 포스코, 최고급 방향성 전기강판 HGO 양산 개발 완료 — 국내외 주요 변압기 제조사에 고효율 전기강판 신제품 1만5천 톤 공급. 2027년에는 저소음·저철손 GO 신제품을 개발·공급할 계획 (철강금속신문)\n2) 미국 상무부, 브라질산 황동봉 반덤핑 연례재심 최종 결과 — Termomecanica São Paulo의 가중평균 덤핑마진 22.06%, 12월 21일 적용 (미국 연방관보)\n3) NNPC·Indorama, 나이지리아 메탄올 공장 공동 건설 추진 — 생산능력 연 175만 톤 계획. 최종 계약과 규제 승인은 남은 단계 (ICIS)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+  "hashtags": [
+    "원자재",
+    "전기강판",
+    "황동",
+    "메탄올",
+    "원재료구매"
+  ]
+}
