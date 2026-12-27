@@ -1,0 +1,223 @@
+{
+ "id": "2026-12-28-brief",
+ "date": "2026-12-28",
+ "issue": 86,
+ "category": "brief",
+ "topic": "supply",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "TODAY'S RAW MATERIALS NEWS",
+   "title": "칠레 Los Bronces\n**1월 15일까지 중단**",
+   "sub": "12월 25일~26일(현지) 국내외 보도 기준\n오늘의 원재료 뉴스 2건",
+   "toc": true
+  },
+  {
+   "type": "news",
+   "category": "nonferrous",
+   "topic": "supply",
+   "src": "reu-los-bronces-court-jan15",
+   "update_of": "2026-12-24-s1",
+   "headline": "칠레 Los Bronces\n**1월 15일까지 중단**",
+   "toc": "칠레 환경법원, Los Bronces 구리광산 가동중단을 1월 15일까지 연장 명령",
+   "orig": "Chilean court orders extension of shutdown at Anglo American's copper mine",
+   "why": "칠레산 구리 1월 조달 일정 점검",
+   "key": {
+    "value": "중단 연장",
+    "label": "1월 15일까지, 환경법원 명령"
+   },
+   "viz": [
+    {
+     "type": "status",
+     "title": "Los Bronces · Anglo American · 칠레",
+     "items": [
+      {
+       "k": "STATUS",
+       "v": "1월 15일까지 가동중단 연장",
+       "sub": "칠레 환경법원이 토요일 명령",
+       "tone": "alert"
+      },
+      {
+       "k": "CAUSE",
+       "v": "수도권 일부 상수원인 강으로 배출",
+       "sub": "회사는 기록적 강설과 융설을 원인으로 설명",
+       "tone": "warn"
+      },
+      {
+       "k": "PENDING",
+       "v": "구리 생산·비용 영향은 회사가 평가 예정"
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "title": "가동중단 경과",
+     "start": "2026-12-17",
+     "end": "2027-01-17",
+     "span": {
+      "from": "2026-12-19",
+      "to": "2027-01-15",
+      "label": "가동중단"
+     },
+     "events": [
+      {
+       "d": "2026-12-19",
+       "t": "환경당국 중단 명령"
+      },
+      {
+       "d": "2026-12-26",
+       "t": "법원 연장 명령"
+      },
+      {
+       "d": "2027-01-15",
+       "t": "연장 기한",
+       "hi": true
+      }
+     ]
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "value": "164,600",
+       "unit": "톤",
+       "label": "Los Bronces 2025년 구리 생산량",
+       "hi": true
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "publisher": "Reuters",
+     "title": "Chilean court orders extension of shutdown at Anglo American's copper mine",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/chilean-court-orders-extension-shutdown-003816866.html",
+     "date": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "category": "steel",
+   "topic": "tariff",
+   "src": "sd-us-china-truce-extend",
+   "headline": "미·중 무역휴전 연장\n**철강 관세 완화는 없어**",
+   "toc": "미·중 무역휴전 2027년 7월 10일까지 연장, 철강 관세 완화는 제외",
+   "orig": "미·중 무역휴전 6개월 연장…내년 7월까지 유지",
+   "why": "중국 관련 조달은 7월 이후 조건도 점검",
+   "key": {
+    "value": "6개월",
+    "label": "미·중 무역휴전 연장 기간"
+   },
+   "viz": [
+    {
+     "type": "timeline",
+     "title": "무역 합의 적용 시한 · 2027년",
+     "start": "2026-12-15",
+     "end": "2027-07-20",
+     "span": {
+      "from": "2027-01-10",
+      "to": "2027-07-10",
+      "label": "연장 기간"
+     },
+     "events": [
+      {
+       "d": "2027-01-10",
+       "t": "기존 시한"
+      },
+      {
+       "d": "2027-07-10",
+       "t": "새 시한",
+       "hi": true
+      }
+     ]
+    },
+    {
+     "type": "status",
+     "title": "이번 연장에 담긴 것과 빠진 것",
+     "items": [
+      {
+       "k": "STEEL",
+       "v": "철강 관세 인하·규제 완화 없음",
+       "sub": "발표 내용에 포함되지 않음",
+       "tone": "alert"
+      },
+      {
+       "k": "MINERALS",
+       "v": "중국산 핵심 광물의 대미 공급 유지에 초점",
+       "tone": "ok"
+      },
+      {
+       "k": "NEXT",
+       "v": "양국이 국내 절차에 따라 이행 공고 예정",
+       "sub": "중국 상무부 24일 설명"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "publisher": "스틸데일리",
+     "title": "미·중 무역휴전 6개월 연장…내년 7월까지 유지",
+     "url": "https://www.steeldaily.co.kr/news/articleView.html?idxno=205495",
+     "date": "2026-12-25"
+    },
+    {
+     "publisher": "이데일리",
+     "title": "[속보]美재무 \"미중 무역휴전 내년 7월 10일까지 6개월 연장\"",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01849926645681800&mediaCodeNo=257",
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "sources": [
+  {
+   "id": "reu-los-bronces-court-jan15",
+   "publisher": "Reuters",
+   "via": "Yahoo Finance",
+   "title": "Chilean court orders extension of shutdown at Anglo American's copper mine",
+   "date": "2026-12-26",
+   "time": "16:38 PST",
+   "accessed": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/chilean-court-orders-extension-shutdown-003816866.html",
+   "evidence": [
+    "A Chilean environmental court ordered on Saturday an extension of the shutdown",
+    "Anglo American's Los Bronces copper mine until January 15",
+    "ordered the mine shut down last Saturday after obtaining court authorization",
+    "following discharges into a river that supplies water to parts of the capital",
+    "record snowfall in the region and subsequent snowmelt had caused several discharges",
+    "The company, whose Los Bronces mine produced 164,600 metric tons of copper in 2025",
+    "would assess the impact on copper production and costs"
+   ]
+  },
+  {
+   "id": "sd-us-china-truce-extend",
+   "publisher": "스틸데일리",
+   "title": "미·중 무역휴전 6개월 연장…내년 7월까지 유지",
+   "date": "2026-12-25",
+   "time": "10:18 KST",
+   "accessed": "2026-12-28",
+   "url": "https://www.steeldaily.co.kr/news/articleView.html?idxno=205495",
+   "evidence": [
+    "미국과 중국이 내년 1월 만료 예정이던 무역휴전을 6개월 연장했다.",
+    "미국 측은 23일(현지시간) 양국이 무역 합의의 적용 시한을 2027년 1월 10일에서 7월 10일로 연장하기로 했다고 밝혔다.",
+    "중국 상무부도 24일 이를 확인하고, 양측이 국내 절차에 따라 연장 조치의 이행 공고를 발표할 예정이라고 설명했다.",
+    "그러나 발표된 내용에 철강제품을 대상으로 한 신규 관세 인하나 규제 완화는 포함되지 않은 것으로 확인됐다.",
+    "철강 분야의 관세나 무역규제가 별도로 완화된 것은 아니다.",
+    "이번 합의는 기존의 관세 관련 조치와 중국산 핵심 광물의 대미 공급을 유지하는 데 초점이 맞춰져 있다."
+   ]
+  }
+ ],
+ "caption": "12월 25일~26일(현지) 국내외 보도 기준 원재료 뉴스 2건.\n\n1) [후속] 칠레 환경법원, Anglo American의 Los Bronces 구리광산 가동중단을 1월 15일까지 연장하도록 명령 — 앞서 환경당국이 강으로의 배출을 이유로 중단을 명령. 2025년 구리 생산은 164,600톤 (Reuters, Yahoo Finance 전재)\n2) 미·중 무역휴전, 2027년 1월 10일에서 7월 10일로 6개월 연장 — 철강 관세 인하나 규제 완화는 포함되지 않음. 중국산 핵심 광물의 대미 공급 유지에 초점 (스틸데일리)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+ "hashtags": [
+  "원자재",
+  "구리",
+  "철강",
+  "관세",
+  "원재료구매"
+ ]
+}
