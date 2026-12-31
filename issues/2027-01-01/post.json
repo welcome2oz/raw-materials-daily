@@ -1,0 +1,432 @@
+{
+ "id": "2027-01-01-brief",
+ "date": "2027-01-01",
+ "issue": 90,
+ "category": "brief",
+ "topic": "tariff",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "TODAY'S RAW MATERIALS NEWS",
+   "title": "미국, 수입 정련구리에\n**15% 관세**",
+   "sub": "12월 31일(현지) 국내외 보도·기관 발표 기준\n오늘의 원재료 뉴스 4건",
+   "toc": true
+  },
+  {
+   "type": "news",
+   "category": "nonferrous",
+   "topic": "tariff",
+   "src": [
+    "reu-us-copper-tariff-factbox",
+    "hk-us-refined-copper-tariff"
+   ],
+   "headline": "미국, 수입 정련구리에\n**15% 관세 부과**",
+   "toc": "미국, 1월 1일부터 정련구리 수입에 15% 관세",
+   "orig": "Factbox-What do Trump’s new copper tariffs cover and who supplies the US?",
+   "why": "대미 수출품용 구리의 제련국 확인",
+   "key": {
+    "value": "15%",
+    "label": "미국 정련구리 수입 관세율"
+   },
+   "viz": [
+    {
+     "type": "stats",
+     "items": [
+      {
+       "value": "15",
+       "unit": "%",
+       "label": "2027년 1월 1일부터",
+       "hi": true
+      },
+      {
+       "value": "30",
+       "unit": "%",
+       "label": "2028년 1월 1일부터"
+      }
+     ]
+    },
+    {
+     "type": "status",
+     "title": "정련구리 수입 관세 · 미국",
+     "items": [
+      {
+       "k": "COVERED",
+       "v": "전기동, 와이어바, 빌릿, 황동·청동 등 합금괴",
+       "tone": "alert"
+      },
+      {
+       "k": "EXCLUDED",
+       "v": "구리 광석·정광·스크랩",
+       "tone": "ok"
+      },
+      {
+       "k": "REFUND",
+       "v": "수출품 제조에 쓴 구리는 환급 가능",
+       "sub": "한국 등 대상국에서 전량 제련·주조한 구리",
+       "tone": "warn"
+      }
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "10월 미국 수입 271,786톤 가운데 칠레산이 약 40%",
+     "src": "reu-us-copper-tariff-factbox"
+    }
+   ],
+   "coverage": [
+    {
+     "publisher": "Reuters",
+     "title": "Trump hits refined copper imports with 15% tariff",
+     "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Reuters",
+     "title": "Factbox-What do Trump’s new copper tariffs cover and who supplies the US?",
+     "url": "https://www.investing.com/news/stock-market-news/factboxwhat-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us-5108501",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "한국경제",
+     "title": "트럼프 구리관세 확정에 뉴욕구리 18% 폭등…세계 공급난 비상",
+     "url": "https://www.hankyung.com/article/202612314231i",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "category": "steel",
+   "topic": "tariff",
+   "src": "snm-korea-china-coated-steel-undertaking",
+   "update_of": "2026-10-26-s1",
+   "headline": "中 도금·컬러강판\n**가격약속 수락**",
+   "toc": "정부, 중국산 도금·컬러강판 가격약속 수락",
+   "why": "수입처가 약속 참여사인지 확인",
+   "key": {
+    "value": "10곳",
+    "label": "가격약속에 참여한 중국 철강그룹"
+   },
+   "viz": [
+    {
+     "type": "stats",
+     "items": [
+      {
+       "value": "10",
+       "unit": "개 그룹",
+       "label": "참여한 중국 철강사",
+       "hi": true
+      },
+      {
+       "value": "18",
+       "unit": "개사",
+       "label": "참여한 수출 무역회사"
+      }
+     ]
+    },
+    {
+     "type": "status",
+     "title": "중국산 아연도금 냉간압연 제품 · 재정경제부 고시",
+     "items": [
+      {
+       "k": "STATUS",
+       "v": "12월 30일 고시, 당일 시행",
+       "tone": "alert"
+      },
+      {
+       "k": "COLOR",
+       "v": "컬러강판은 두께 0.6㎜ 이하만 적용",
+       "sub": "일반용·가공용·구조용",
+       "tone": "warn"
+      },
+      {
+       "k": "REVIEW",
+       "v": "2027년 1월부터 분기마다 하한 재산정",
+       "sub": "중국 내수 시세와 원·달러 환율 반영"
+      }
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "바오스틸·수강·포두강철·경업강철 등이 참여"
+    }
+   ],
+   "coverage": [
+    {
+     "publisher": "철강금속신문",
+     "title": "정부, 中 도금·컬러강판 가격약속 수락…규격별 최저수입가격 차등 적용",
+     "url": "http://www.snmnews.com/news/articleView.html?idxno=579420",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "category": "resin",
+   "topic": "maker",
+   "src": "hk-soil-shaheen-delay",
+   "update_of": "2026-11-26-s1",
+   "headline": "에쓰오일 샤힌 투자\n**종료일 9개월 연기**",
+   "toc": "에쓰오일 샤힌, 투자 종료일 2027년 9월 30일로 연기",
+   "orig": "9조 들인 '샤힌 프로젝트' 상업가동 9개월 늦췄다",
+   "why": "국내 신규 물량 유입 시점 재점검",
+   "key": {
+    "value": "9개월",
+    "label": "샤힌 투자 종료일 연기"
+   },
+   "viz": [
+    {
+     "type": "timeline",
+     "title": "투자 종료일 변경 · 12월 30일 공시",
+     "start": "2026-12-01",
+     "end": "2027-10-31",
+     "span": {
+      "from": "2026-12-31",
+      "to": "2027-09-30",
+      "label": "연기 기간"
+     },
+     "events": [
+      {
+       "d": "2026-12-31",
+       "t": "기존 종료일"
+      },
+      {
+       "d": "2027-09-30",
+       "t": "변경 종료일",
+       "hi": true
+      }
+     ]
+    },
+    {
+     "type": "status",
+     "title": "에쓰오일 · 샤힌 프로젝트",
+     "items": [
+      {
+       "k": "BASIS",
+       "v": "종료 기준: 시운전 완료 → 상업가동 개시",
+       "tone": "alert"
+      },
+      {
+       "k": "START",
+       "v": "1분기 첫 제품 생산 예정",
+       "sub": "상반기 중 공정별 원료 투입",
+       "tone": "warn"
+      },
+      {
+       "k": "BUDGET",
+       "v": "투자금액은 그대로"
+      }
+     ]
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "value": "180",
+       "unit": "만t",
+       "label": "샤힌 연간 에틸렌 생산량",
+       "hi": true
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "publisher": "한국경제",
+     "title": "9조 들인 '샤힌 프로젝트' 상업가동 9개월 늦췄다",
+     "url": "https://www.hankyung.com/article/2026123140511",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "category": "chemical",
+   "topic": "regulation",
+   "src": [
+    "motir-gasoline-cap-lifted",
+    "hk-gasoline-cap-lifted"
+   ],
+   "headline": "휘발유 수출제한\n**1월 1일 해제**",
+   "toc": "정부, 휘발유 상한제와 수출제한 함께 해제",
+   "why": "석유제품 수급 규제 변화 확인",
+   "key": {
+    "value": "1월 1일",
+    "label": "휘발유 수출제한 해제"
+   },
+   "viz": [
+    {
+     "type": "status",
+     "title": "석유제품 규제 변경 · 산업통상부",
+     "items": [
+      {
+       "k": "휘발유",
+       "v": "수출제한·상한제 동시 해제",
+       "sub": "상한제 도입 약 10개월 만",
+       "tone": "ok"
+      },
+      {
+       "k": "경유·등유",
+       "v": "상한제 유지",
+       "tone": "warn"
+      }
+     ]
+    },
+    {
+     "type": "calendar",
+     "start": "2027-01-01",
+     "days": 15,
+     "rows": [
+      {
+       "label": "휘발유",
+       "sub": "규제 해제",
+       "src": "motir-gasoline-cap-lifted",
+       "bars": [
+        {
+         "from": "2027-01-01",
+         "to": "2027-01-01",
+         "kind": "vote",
+         "label": "해제"
+        }
+       ]
+      },
+      {
+       "label": "경유·등유",
+       "sub": "16차 상한 지정 예정",
+       "src": "motir-gasoline-cap-lifted",
+       "bars": [
+        {
+         "from": "2027-01-15",
+         "to": "2027-01-15",
+         "kind": "vote",
+         "label": "15일"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "publisher": "산업통상부",
+     "title": "(참고자료)휘발유 최고가격, 2027년 1월 1일부로 해제",
+     "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172610/view?mno=&pageIndex=1",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "한국경제",
+     "title": "석유 최고가격제 10개월만에 해제",
+     "url": "https://www.hankyung.com/article/2026123142151",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ],
+ "sources": [
+  {
+   "id": "reu-us-copper-tariff-factbox",
+   "publisher": "Reuters",
+   "via": "Investing.com",
+   "title": "Factbox-What do Trump’s new copper tariffs cover and who supplies the US?",
+   "date": "2026-12-31",
+   "time": "03:11 AM",
+   "accessed": "2027-01-01",
+   "url": "https://www.investing.com/news/stock-market-news/factboxwhat-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us-5108501",
+   "evidence": [
+    "ordered a 15% tariff on refined copper imports from January 1, 2027",
+    "a rate set to double in a year’s time.",
+    "The new levies cover copper cathodes",
+    "wire bars, billets and unwrought alloys such as brass and bronze.",
+    "Copper ores, concentrates and scrap are excluded.",
+    "Manufacturers may be able to reclaim the tariff on imported copper used to make goods for export.",
+    "Trading partners eligible for refunds include Canada, Mexico, Britain, the European Union, Japan, South Korea",
+    "the copper must come from eligible US trading partners and must have been entirely smelted and cast in those countries.",
+    "Chile supplied nearly 40% of the record 271,786 tons imported in October"
+   ]
+  },
+  {
+   "id": "hk-us-refined-copper-tariff",
+   "publisher": "한국경제",
+   "title": "트럼프 구리관세 확정에 뉴욕구리 18% 폭등…세계 공급난 비상",
+   "date": "2026-12-31",
+   "time": "19:22",
+   "accessed": "2027-01-01",
+   "url": "https://www.hankyung.com/article/202612314231i",
+   "evidence": [
+    "트럼프 대통령은 전 날 구리 합금을 포함한 정련 구리 수입품에 내년 1월 1일부터 15%, 2028년 1월 1일부터 30%의 관세를 부과하는 포고령에 서명했다."
+   ]
+  },
+  {
+   "id": "snm-korea-china-coated-steel-undertaking",
+   "publisher": "철강금속신문",
+   "title": "정부, 中 도금·컬러강판 가격약속 수락…규격별 최저수입가격 차등 적용",
+   "date": "2026-12-31",
+   "time": "13:29",
+   "accessed": "2027-01-01",
+   "url": "http://www.snmnews.com/news/articleView.html?idxno=579420",
+   "evidence": [
+    "재정경제부는 30일 중국산 아연 및 아연합금 표면처리 냉간압연 제품에 대한 수출가격 인상약속 수락 내용을 담은 제2026-128호 고시를 발표하고 이날부터 시행에 들어갔다.",
+    "이번 가격약속에는 바오스틸과 수강, 포두강철, 경업강철 등 중국오광화공수출입상회 소속 철강사 10개 그룹과 이들 제품을 수출하는 무역회사 18개사가 참여했다.",
+    "컬러강판은 일반용과 가공용, 구조용 가운데 두께 0.6㎜ 이하 제품에 한해 가격약속을 적용한다.",
+    "2027년 1월부터는 중국 철강가격 정보업체 마이스틸이 발표하는 중국 내수가격과 한국은행이 공표하는 원·달러 환율을 토대로 분기마다 최저수입가격을 새로 산정한다."
+   ]
+  },
+  {
+   "id": "hk-soil-shaheen-delay",
+   "publisher": "한국경제",
+   "title": "9조 들인 '샤힌 프로젝트' 상업가동 9개월 늦췄다",
+   "date": "2026-12-31",
+   "time": "17:01",
+   "accessed": "2027-01-01",
+   "url": "https://www.hankyung.com/article/2026123140511",
+   "evidence": [
+    "에쓰오일은 샤힌 프로젝트의 투자 종료일을 2026년 12월 31일에서 2027년 9월 30일로 9개월 늦췄다고 지난 30일 공시했다.",
+    "종료 기준도 시운전 완료에서 상업가동 개시로 변경했다.",
+    "투자금액은 바뀌지 않았다.",
+    "에틸렌 생산량만 연 180만t에 달하는 샤힌 프로젝트의 가동 시점을 최대한 늦춰 국내 시장 공급 과잉을 일부 해소하기 위한 결정이라는 의미다.",
+    "1분기에 첫 제품을 생산하고 상반기 중 공정별로 원료를 투입해 가동률을 높일 예정이다."
+   ]
+  },
+  {
+   "id": "motir-gasoline-cap-lifted",
+   "publisher": "산업통상부",
+   "title": "(참고자료)휘발유 최고가격, 2027년 1월 1일부로 해제",
+   "date": "2026-12-31",
+   "accessed": "2027-01-01",
+   "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172610/view?mno=&pageIndex=1",
+   "evidence": [
+    "정부는 최근 국제유가 및 국제제품가격 동향, 중동정세와 국제 석유시장 전망, 민생 영향 등을 종합적으로 고려하여 휘발유 최고가격을 해제하기로 결정하였다.",
+    "휘발유 최고가격 해제에 따라 휘발유에 대한 수출제한도 동시에 해제한다.",
+    "다음 16차 최고가격은 2주 뒤인 2027년 1월 15일부로 지정할 예정이다."
+   ]
+  },
+  {
+   "id": "hk-gasoline-cap-lifted",
+   "publisher": "한국경제",
+   "title": "석유 최고가격제 10개월만에 해제",
+   "date": "2026-12-31",
+   "time": "18:48",
+   "accessed": "2027-01-01",
+   "url": "https://www.hankyung.com/article/2026123142151",
+   "evidence": [
+    "정부가 1일 0시부로 휘발유 최고가격제를 해제했다.",
+    "중동 전쟁으로 치솟은 기름값을 잡기 위해 가격에 상한을 둔 지 약 10개월 만이다.",
+    "휘발유 수출제한도 함께 풀었다.",
+    "화물차와 난방에 주로 쓰이는 경유와 등유는 최고가격제를 그대로 유지했다."
+   ]
+  }
+ ],
+ "caption": "12월 31일(현지) 국내외 보도·기관 발표 기준 원재료 뉴스 4건.\n\n1) 미국, 1월 1일부터 정련구리 수입에 15% 관세, 2028년 1월 1일부터는 30%. 광석·정광·스크랩은 제외. 수출품 제조에 쓴 구리는 한국 등 대상국에서 전량 제련·주조한 경우 환급받을 수 있음 (Reuters, Investing.com 전재 / 한국경제)\n2) [후속] 정부, 중국산 도금·컬러강판 가격약속 수락. 12월 30일 고시·시행, 중국 철강사 10개 그룹과 무역회사 18개사 참여 (철강금속신문)\n3) [후속] 에쓰오일, 샤힌 프로젝트 투자 종료일을 2026년 12월 31일에서 2027년 9월 30일로 연기. 종료 기준은 시운전 완료에서 상업가동 개시로 변경 (한국경제)\n4) 정부, 1월 1일부로 휘발유 수출제한과 상한제 해제. 경유·등유 상한제는 유지 (산업통상부 / 한국경제)\n\n구매 관점은 의견이며, 정확한 내용은 각 원문을 확인하세요.",
+ "hashtags": [
+  "원자재",
+  "구리",
+  "철강",
+  "석유화학",
+  "원재료구매"
+ ]
+}
