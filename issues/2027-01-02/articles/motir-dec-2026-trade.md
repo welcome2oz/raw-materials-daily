@@ -1,6 +1,6 @@
 source_id: motir-dec-2026-trade
 url: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1
-fetched_at: 2027-01-02T05:20:00+09:00
+fetched_at: 2027-01-02T05:06:32+09:00 (파일 저장 시각)
 method: WebFetch (루틴)
 
 HEADLINE: 2026년 12월 및 연간 수출입 동향
